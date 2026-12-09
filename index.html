@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Navya Sonti | Portfolio</title>
+<meta name="description" content="Navya Sonti, program manager and data analyst (SQL, Power BI, Python). Projects, experience and contact details.">
+<meta property="og:title" content="Navya Sonti | Portfolio">
+<meta property="og:description" content="Program manager and data analyst: SQL, Power BI, Python. Projects, experience and contact details.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121615);--ink:light-dark(#18201e,#e8ecea);--mute:light-dark(#5e6966,#9aa6a2);--line:light-dark(#e3e8e6,#26302d);--soft:light-dark(#f5f8f7,#1a201e);--card:light-dark(#ffffff,#171c1b);--green:#00463c;--mint:#cdeee0;--coral:#ff6f59;--acc:light-dark(#00695a,#7fd8bf);--tag:light-dark(#eaf3f0,#1f2e2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--acc)}html{scroll-padding-top:76px;scroll-behavior:smooth}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+section.block{padding:56px 0 8px}
+h2{font-size:clamp(26px,3vw,32px);margin-bottom:8px}
+.lead{color:var(--mute);margin:0 0 22px;max-width:68ch}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+.brand{font:700 18px "Inter Tight",sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+.nav a{color:var(--mute);text-decoration:none;font-size:15px;font-weight:500;padding:8px 12px;border-radius:8px;white-space:nowrap;min-height:40px;display:flex;align-items:center}
+.nav a:hover{color:var(--ink);background:var(--soft)}
+@media(max-width:600px){.top .wrap{gap:8px}.brand{display:none}.nav{margin-left:0}.nav a{padding:8px 9px}.nav a.opt{display:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home">Navya Sonti</a>
+  <nav class="nav" aria-label="Sections"><a class="opt" href="#featured">Featured</a><a href="#work" data-go="sql">SQL</a><a href="#work">Projects</a><a href="#experience">Experience</a><a class="opt" href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(36px,6vw,72px) 0 28px}
+.hero h1{font-size:clamp(40px,6vw,56px);letter-spacing:-.01em}
+.role{font-size:clamp(18px,2vw,21px);color:var(--acc);font-weight:600;margin:12px 0 16px}
+.hero p.sum{font-size:17px;color:var(--ink);margin:0 0 22px;max-width:56ch}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}
+.btn:hover{border-color:var(--acc)}.btn.pri{background:var(--green);color:#fff;border-color:var(--green)}
+.kit{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 22px}
+.kit li{font-size:14px;font-weight:500;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+.kit li.sql{background:var(--green);border-color:var(--green);color:#fff;font-weight:600}
+.panel{position:relative;aspect-ratio:5/4;border-radius:18px;background:var(--green);overflow:hidden;box-shadow:0 24px 48px -24px rgb(0 70 60/.45)}
+.panel svg{position:absolute;inset:0;width:100%;height:100%}
+.panel figcaption{position:absolute;left:18px;bottom:14px;color:#cdeee0;font-size:13px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:24px}
+.figs div{padding:20px 18px}.figs div+div{border-left:1px solid var(--line)}
+.figs b{display:block;font:700 clamp(26px,3vw,34px)/1.1 "Inter Tight",sans-serif;color:var(--ink)}
+.figs span{color:var(--mute);font-size:14px;line-height:1.4;display:block;margin-top:6px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.panel{aspect-ratio:16/9}.panel figcaption{display:none}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(3){border-left:0}.figs div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<main class="wrap" id="home">
+<div class="hero">
+  <div>
+    <h1>Navya Sonti</h1>
+    <p class="role">Program Manager · Data &amp; Business Analytics · SQL</p>
+    <p class="sum">Hii, I’m Navya! I’m a program manager with 4+ years in data analytics. Right now I run the master schedule for production rate-optimization projects on Boeing’s $1B facilities initiative. Most of my hands-on data work happens in SQL, whether that’s checking data, tuning queries or getting it ready for reports. I’m also doing my EMBA, with the goal of moving into technical program management.</p>
+    <ul class="kit" aria-label="Core tools"><li class="sql">SQL · SQL Server · PostgreSQL · Snowflake</li><li>Power BI</li><li>Python</li><li>Tableau</li><li>Excel</li></ul>
+    <div class="links">
+      <a class="btn pri" href="mailto:navyasonti.w@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/navya-sonti">LinkedIn</a>
+      <a class="btn" href="#work" data-go="sql">SQL projects</a>
+      <a class="btn" href="#work">All projects</a>
+    </div>
+  </div>
+  <figure class="panel" aria-hidden="true" style="margin:0"><svg id="cover" preserveAspectRatio="none"></svg><figcaption>Integrated master schedule</figcaption></figure>
+</div>
+<div class="figs">
+  <div><b>4+ yrs</b><span>in data analytics and program delivery</span></div>
+  <div><b>19</b><span>major tool moves scheduled across 5 plants</span></div>
+  <div><b>~800K</b><span>records validated with SQL in an SAP-to-SQL Server migration</span></div>
+  <div><b>20+</b><span>weekly users of my Power BI dashboards</span></div>
+</div>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.feat{grid-template-columns:1fr}}
+.card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;transition:box-shadow .15s,border-color .15s}
+.card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--line));box-shadow:0 10px 28px -16px rgb(0 0 0/.25)}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.card .cl{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--acc);font-weight:600}.card .cl:empty{display:none}
+.card .pill{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--tag);color:var(--acc)}
+.card h3{font-size:18px;line-height:1.3}
+.card .org{color:var(--mute);font-size:14px}
+.card .kpi{font-weight:600;font-size:15px;color:var(--ink)}
+.feat .card{padding:24px}.feat .card h3{font-size:20px}.feat .card .kpi{font:700 22px/1.2 "Inter Tight",sans-serif;color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{background:var(--tag);color:var(--ink);font-size:13px;padding:2px 9px;border-radius:6px}
+</style>
+<section class="block" id="featured">
+  <h2>Featured work</h2>
+  <p class="lead">A few projects I’m proud of, from running a program schedule to cleaning up messy data with SQL.</p>
+  <div class="feat" id="feat"></div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.chip{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.chip span{color:var(--mute);margin-left:6px}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.chip[aria-pressed=true] span{color:#cdeee0}
+.group{padding-top:30px}
+.group>h3{font-size:22px;display:flex;gap:10px;align-items:baseline}.group>h3 small{font:500 14px Inter;color:var(--mute)}
+.group p.lead{margin:6px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0 0 14px}
+.proof a{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.proof a:hover{border-color:var(--acc)}.proof b{display:block;font:700 22px "Inter Tight",sans-serif;color:var(--acc)}.proof span{font-size:13px;color:var(--mute);line-height:1.35}
+</style>
+<section class="block" id="work">
+  <h2>Projects</h2>
+  <p class="lead">Pick a category or browse everything. Click a project to see the details.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+  <div id="groups"></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.two h3{font-size:20px;margin-bottom:16px}
+.about p{margin:0 0 14px;max-width:62ch}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:22px}
+.tl div{position:relative;padding-bottom:16px}
+.tl div::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl b{display:block}.tl span{color:var(--mute);font-size:15px}
+.skills{display:grid;gap:12px}
+.skills div{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.skills .sk1{border-color:var(--green);background:var(--tag)}.skills h4{font:600 15px "Inter Tight",sans-serif;margin:0 0 6px}.skills p{margin:0;font-size:15px;color:var(--mute)}
+.list{display:grid;gap:0}
+.list div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.list b{font-weight:600}.list span{color:var(--mute);font-size:14px;white-space:nowrap}.list p{grid-column:1/-1;margin:0;color:var(--mute);font-size:15px}
+@media(max-width:600px){.list div{grid-template-columns:1fr}.list span{white-space:normal}}
+.foot{margin:64px 0 0;padding:32px 0 48px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.foot h2{font-size:24px;margin:0;flex-basis:100%}
+.foot a,.foot span{color:var(--ink);font-size:15px}
+</style>
+<section class="block" id="experience">
+  <h2>Experience &amp; skills</h2>
+  <div class="two">
+    <div class="about">
+      <p>I started in healthcare analytics, moved into data science during my master’s, validated about 800,000 migrated records in SQL Server at Occidental Petroleum, and found the work I enjoy most at Boeing: keeping a complex program on schedule. Leading moves across five plants showed me I’m good at keeping teams aligned, spotting risk early and helping people do their best work. I also mentored an intern in data analysis and advanced Excel.</p>
+      <p>My goal is Technical Program Management at a software company, combining program discipline with a real understanding of data.</p>
+      <h3 style="margin-top:26px">Experience</h3>
+      <div class="tl" id="tl"></div>
+    </div>
+    <div><h3>Skills</h3><div class="skills" id="skills"></div></div>
+  </div>
+</section>
+
+<section class="block" id="education">
+  <h2>Education &amp; certifications</h2>
+  <div class="two">
+    <div><h3>Education</h3><div class="list">
+      <div><b>Executive MBA, Software Engineering concentration</b><span>2026 – 2028 (expected)</span><p>New England College</p></div>
+      <div><b>M.S. Data Science</b><span>2021 – 2023</span><p>University of Colorado Boulder · GPA 3.65</p></div>
+      <div><b>B.Tech, Electronics &amp; Computer Engineering</b><span>2016 – 2020</span><p>KL University, India · GPA 3.62</p></div>
+    </div></div>
+    <div><h3>Recognition &amp; certifications</h3><div class="list">
+      <div><b>Manager Appreciation Award, Boeing</b><span>2026</span><p>For scheduling on the $1B facilities initiative and leading a workplace relocation. <a href="https://drive.google.com/file/d/1og9SHqFJlAMnbTE0FHCLyOZfmPI9dQoL/view?usp=share_link">View certificate ↗</a></p></div>
+      <div><b>Harnessing the Power of Data with Power BI</b><span>Sep 2024</span><p>Microsoft, via Coursera. <a href="https://www.coursera.org/account/accomplishments/verify/CZENTXDV6688">Verify ↗</a></p></div>
+      <div><b>Introduction to Python · Intermediate Python</b><span>Sep 2021</span><p>DataCamp</p></div>
+    </div></div>
+  </div>
+</section>
+
+<footer class="foot" id="contact">
+  <h2>Get in touch</h2>
+  <a class="btn pri" href="mailto:navyasonti.w@gmail.com">Email me</a>
+  <span>navyasonti.w@gmail.com</span>
+  <a href="https://www.linkedin.com/in/navya-sonti">linkedin.com/in/navya-sonti</a>
+  <a href="#home">Back to top ↑</a>
+</footer>
+</main>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgb(0 0 0/.35);opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
+.peek{position:fixed;top:0;right:0;bottom:0;width:min(660px,100%);background:var(--bg);border-left:1px solid var(--line);box-shadow:-12px 0 40px rgb(0 0 0/.15);transform:translateX(102%);transition:transform .25s ease;z-index:11;overflow-y:auto;padding:22px clamp(18px,4vw,40px) 60px}
+body.open .scrim{opacity:1;pointer-events:auto}body.open .peek{transform:none}
+.peek .bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.x{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-size:20px;cursor:pointer}
+.peek h3{font-size:clamp(24px,4vw,30px);margin:4px 0 16px}
+.props{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px 14px;font-size:15px;margin-bottom:20px}
+.props dt{color:var(--mute)}.props dd{margin:0}
+.peek h4{font:600 16px "Inter Tight",sans-serif;margin:24px 0 8px}
+.peek ul{padding-left:20px;margin:0}.peek li{margin-bottom:6px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.res div{background:var(--soft);border-radius:10px;padding:12px 14px}
+.res b{display:block;font:700 22px "Inter Tight",sans-serif;color:var(--acc);white-space:nowrap}
+.res span{font-size:13px;color:var(--mute);line-height:1.35;display:block}
+.peek pre{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;margin:0}
+.cpy{float:right;min-height:32px;padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;cursor:pointer;margin:-4px -4px 0 0}
+.bars{display:flex;flex-direction:column;gap:8px}
+.bars div{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:14px}
+.bars i{display:block;height:14px;border-radius:4px;background:var(--acc)}.bars b{text-align:right;font-variant-numeric:tabular-nums}
+.tl2{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.tlr{display:flex;height:18px;border-radius:4px;overflow:hidden}.tlr i{display:block;min-width:1px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:10px}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.hm{display:grid;grid-template-columns:2.6em repeat(24,minmax(0,1fr));gap:2px;font-size:12px;color:var(--mute);align-items:center}
+.hm i{display:block;aspect-ratio:1;border-radius:2px;background:var(--acc)}.hm b{font-weight:400;font-size:11px}
+.fig2{margin:18px 0 0}.fig2 img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line);background:#fff}.fig2 figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.plan{background:var(--tag);border-radius:10px;padding:10px 12px;font-size:14px;margin:-6px 0 18px}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="peek" id="peek" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pt">
+  <div class="bar"><span style="color:var(--acc);font-size:14px;font-weight:600" id="pcat"></span><button class="x" id="px" aria-label="Close">×</button></div>
+  <div id="pbody"></div>
+</aside>
+
+<script>
+{
+const CATS=[
+ {id:'program-management',e:'📅',t:'Program Management',lead:'Integrated Master Scheduling, cross-functional coordination and risk management on aerospace and defense programs.'},
+ {id:'sql',e:'🧮',t:'SQL Projects',lead:'I use SQL in almost every project, from validating a migration in SQL Server to tuning PostgreSQL queries and building Power BI data models. The projects below are in progress and use public data.',
+  proof:[['~800K','records validated in SQL Server','sap-migration'],['8% → <1%','exception rate after SQL Server validation fixes','sap-migration'],['−30%','query time from PostgreSQL tuning','phycare-dashboards'],['Star schema','SQL Server models with row-level security','supply-chain-bi']]},
+ {id:'emba',e:'🧭',t:'EMBA Strategy & Leadership',lead:'Consulting challenges, case analyses and research from my Executive MBA at New England College, where I am building the business and people side of technical program management.'},
+ {id:'dashboards',e:'📊',t:'Dashboards & BI',lead:'Power BI reporting built on clean dimensional models, used by real teams every week.'},
+ {id:'data-quality',e:'🗄️',t:'Data Quality & Integration',lead:'Validating and combining data so the numbers people rely on are right.'},
+ {id:'machine-learning',e:'🧠',t:'Machine Learning',lead:'Forecasting, classification and statistical analysis in Python, R and SAS.'},
+ {id:'computer-vision',e:'🎥',t:'Computer Vision',lead:'Teaching a model to understand what people are doing in video, from body keypoints to second-by-second labels.'},
+ {id:'nlp-ai',e:'🤖',t:'NLP & Generative AI',lead:'Language models, from training a text classifier to prompting large language models.'},
+ {id:'ipl-analytics',e:'🏏',t:'IPL Cricket Analytics',lead:'My semester project for Machine Learning at CU Boulder (fall 2022): one Indian Premier League dataset (2008–2020), taken from exploration through clustering, rule mining, classification and regression.'},
+ {id:'academic',e:'🎓',t:'Coursework',lead:'Hands-on work from my M.S. in Data Science, coursework and independent practice, in R, Python (scikit-learn, PyTorch) and Excel. Each card shows the method, the code and what it found.'},
+ {id:'web-dev',e:'💻',t:'Web Development',lead:'Front-end projects I am building to practice HTML, CSS and JavaScript.'}
+];
+const P=[
+ {id:'sql-supply-chain',c:'sql',status:'planned',e:'🚚',t:'Supplier Performance & Late-Delivery Risk',org:'Portfolio project · PostgreSQL',when:'',role:'Data analyst',kpi:'180K-order supply chain dataset',
+  sum:'Which shipping modes, regions and products drive late deliveries, and where should a supply chain team act first? A SQL-only analysis of the public DataCo Smart Supply Chain dataset (about 180,000 orders).',
+  res:[['180K','orders in the public dataset'],['5','business questions to answer in SQL'],['PostgreSQL','database, with a Tableau or Power BI view on top']],
+  pts:['Load the raw CSV into staging tables, then build clean, typed tables for orders, customers, products and shipments.','Measure on-time vs. late delivery by shipping mode, market and region, and rank the worst performers with window functions.','Find products and categories where delays cost the most revenue, with running totals and percent-of-total.','Flag orders at risk of running late from scheduled vs. actual shipping days, and publish the results as reusable views.','Tune the slowest query with indexes and EXPLAIN ANALYZE, and record the before-and-after timing.'],
+  code:'WITH orders AS (\n  SELECT shipping_mode, order_region,\n         days_for_shipping_real - days_for_shipment_scheduled AS days_late\n  FROM supply_chain_orders\n)\nSELECT shipping_mode, order_region,\n       COUNT(*) AS orders,\n       ROUND(100.0 * AVG(CASE WHEN days_late > 0 THEN 1 ELSE 0 END), 1) AS pct_late,\n       RANK() OVER (PARTITION BY shipping_mode\n                    ORDER BY AVG(days_late) DESC) AS worst_region_rank\nFROM orders\nGROUP BY shipping_mode, order_region;',
+  tools:['PostgreSQL','CTEs','Window functions','Indexing','Views']},
+ {id:'sql-schedule-health',c:'sql',status:'planned',e:'🗓️',t:'Program Schedule Health Database',org:'Portfolio project · SQL Server',when:'',role:'Program analyst',kpi:'IMS data model + EVM in SQL',
+  sum:'A SQL Server database that models an integrated master schedule (tasks, dependencies, milestones and cost) and answers the questions program managers ask every week: what slipped, what does it push, and are we on budget? Built on synthetic data, with no employer data.',
+  res:[['4','core tables: tasks, dependencies, milestones, cost'],['Recursive','dependency tracing to find downstream impact'],['SPI / CPI','earned value metrics calculated in SQL']],
+  pts:['Design a normalized schema with keys and constraints for tasks, predecessor links, milestones and weekly cost snapshots.','Trace every task downstream of a slipped task with a recursive CTE, and rank the impact by distance and slip days.','Calculate earned value metrics (planned value, earned value, actual cost, SPI and CPI) by work package and week.','Package the weekly status report as stored procedures and views that feed a Power BI dashboard.'],
+  code:'WITH downstream AS (\n  SELECT d.succ_id AS task_id, 1 AS depth\n  FROM dependencies d\n  WHERE d.pred_id = @slipped_task\n  UNION ALL\n  SELECT d.succ_id, ds.depth + 1\n  FROM dependencies d\n  JOIN downstream ds ON d.pred_id = ds.task_id\n)\nSELECT t.task_id, t.task_name, MIN(ds.depth) AS steps_away,\n       DATEDIFF(day, t.baseline_finish, t.forecast_finish) AS slip_days\nFROM downstream ds\nJOIN tasks t ON t.task_id = ds.task_id\nGROUP BY t.task_id, t.task_name, t.baseline_finish, t.forecast_finish\nORDER BY steps_away;',
+  tools:['SQL Server','T-SQL','Recursive CTEs','Stored procedures','Earned value']},
+ {id:'sql-migration-reconciliation',c:'sql',status:'planned',e:'🔁',t:'Data Migration Reconciliation Toolkit',org:'Portfolio project · SQL Server',when:'',role:'Data analyst',kpi:'source-to-target checks in SQL',
+  sum:'A reusable set of SQL checks for proving that data arrived correctly after a system migration, based on what I learned validating about 800,000 records at Occidental Petroleum, rebuilt here on public data with errors injected on purpose.',
+  res:[['6','check types: counts, missing, extra, duplicates, mismatches, formats'],['1','summary exception report per batch']],
+  pts:['Load a public dataset as the “source”, copy it as the “target”, and inject realistic errors (duplicates, missing codes, swapped coordinates, bad dates).','Write checks for row counts, records missing from either side, duplicate keys, field-level mismatches and invalid formats.','Roll every check into one exception report with counts and an exception rate per batch.','Show how the exception rate falls as fixes are applied, the way it did from about 8% to under 1% on the real project.'],
+  code:'SELECT COALESCE(s.vendor_id, t.vendor_id) AS vendor_id,\n       CASE\n         WHEN t.vendor_id IS NULL THEN \'Missing in target\'\n         WHEN s.vendor_id IS NULL THEN \'Unexpected in target\'\n         WHEN ISNULL(s.cost_center, \'\') <> ISNULL(t.cost_center, \'\') THEN \'Cost center mismatch\'\n         WHEN s.latitude <> t.latitude OR s.longitude <> t.longitude THEN \'Location mismatch\'\n         ELSE \'Match\'\n       END AS check_result\nFROM src.vendors s\nFULL OUTER JOIN tgt.vendors t ON s.vendor_id = t.vendor_id;',
+  tools:['SQL Server','Data validation','FULL OUTER JOIN','Data quality']},
+ {id:'sql-cohort-retention',c:'sql',status:'planned',e:'🛒',t:'E-commerce Customer Cohorts & Retention',org:'Portfolio project · Snowflake',when:'',role:'Data analyst',kpi:'~100K-order marketplace dataset',
+  sum:'How many customers come back after their first purchase, and which ones are worth the most? Cohort retention, RFM segmentation and a purchase funnel on the public Olist Brazilian e-commerce dataset (about 100,000 orders).',
+  res:[['~100K','orders across 9 related tables'],['3','analyses: cohorts, RFM segments, funnel']],
+  pts:['Model the 9 source tables (orders, items, payments, reviews, customers and more) in Snowflake.','Build a monthly cohort retention table: of customers who first bought in a month, how many bought again 1, 2 and 3 months later.','Segment customers by recency, frequency and monetary value (RFM) with NTILE, and size each segment’s revenue.','Connect delivery delays to review scores to show how logistics affects customer satisfaction.'],
+  code:'WITH first_orders AS (\n  SELECT c.customer_unique_id,\n         DATE_TRUNC(\'month\', MIN(o.order_purchase_timestamp)) AS cohort_month\n  FROM orders o JOIN customers c ON o.customer_id = c.customer_id\n  GROUP BY c.customer_unique_id\n), activity AS (\n  SELECT c.customer_unique_id,\n         DATE_TRUNC(\'month\', o.order_purchase_timestamp) AS order_month\n  FROM orders o JOIN customers c ON o.customer_id = c.customer_id\n)\nSELECT f.cohort_month,\n       DATEDIFF(\'month\', f.cohort_month, a.order_month) AS months_since_first,\n       COUNT(DISTINCT a.customer_unique_id) AS active_customers\nFROM first_orders f\nJOIN activity a ON a.customer_unique_id = f.customer_unique_id\nGROUP BY 1, 2\nORDER BY 1, 2;',
+  tools:['Snowflake','Cohort analysis','RFM','NTILE','Data modeling']},
+ {id:'sql-practice-log',c:'sql',status:'planned',e:'📝',t:'SQL Practice Log',org:'Ongoing · DataLemur & LeetCode',when:'',role:'Learner',kpi:'problems grouped by skill',
+  sum:'A running log of SQL interview-style problems I solve, grouped by the skill each one practices, with my solution and one line on the approach.',
+  res:[['5','skill groups: joins, aggregation, window functions, CTEs, date logic']],
+  pts:['Solve problems regularly and log each with its difficulty, skill and a short note on the approach.','Apply each new technique to one of the projects above, so practice turns into portfolio work.','Track progress by skill group to show steady growth over time.'],
+  tools:['SQL','Window functions','CTEs','Problem solving']},
+ {id:'boeing-ims',c:'program-management',e:'✈️',t:'$1B Production Rate Optimization – Integrated Master Schedule',org:'Boeing - Infosys',when:'Jul 2026 – Present',role:'Program Manager (IMS)',kpi:'19 tool moves · 5 plants',
+  sum:'Boeing is investing $1B to upgrade facilities, strengthen its production system and work down a 6,100-aircraft backlog. I own the Integrated Master Schedule for the rate-optimization projects on the 767 and 787 programs, which protect revenue flow and keep the programs competitive.',
+  res:[['19','major tool moves scheduled across 5 plants'],['1 mo','767 moves pulled in'],['1.5 mo','787 moves pulled in'],['1 mo','cut from a defense program schedule']],
+  pts:['Built and maintain the schedule for 19 major tool moves across the 767, 787 and defense programs, spanning a 3-year project window.','Compressed the 767 and 787 move schedules so the work finishes by December 2026.','Main point of contact for facilities, tooling, IT, fabrication, supply chain and procurement teams, reporting to 3 managers.','Track scope and schedule changes, log and escalate risks, and write lessons learned after each move.'],
+  tools:['Integrated Master Scheduling','Risk management','Stakeholder management','Excel','PowerPoint']},
+ {id:'defense-portfolio',c:'program-management',e:'🚁',t:'Defense Optimization Portfolio – 8 Projects incl. CH-53K',org:'Boeing - Infosys',when:'Jul 2026 – Present',role:'Associate IPT Project Leader',kpi:'8 defense projects',
+  sum:'As an Associate Integrated Product Team (IPT) project leader, I help manage a portfolio of 8 defense optimization projects, including work supporting the CH-53K.',
+  res:[['8','defense optimization projects supported'],['1 mo','schedule reduction on one program']],
+  pts:['Keep project schedules, milestones and dependencies current across the portfolio.','Surface risks and schedule conflicts early so leaders can act on them.'],
+  tools:['IPT coordination','Scheduling','Status reporting']},
+ {id:'relocation',c:'program-management',e:'🏢',t:'Workplace Relocation: 45 People, 2 Departments in 3 Weeks',org:'Boeing - Infosys',when:'2026',role:'Relocation & space-management lead',kpi:'2-month plan done in 3 weeks',
+  sum:'Planned and ran the relocation of two departments as part of the facilities initiative. The move was scoped at two months, and we delivered it in three weeks. This work earned a Manager Appreciation Award.',
+  res:[['45','people relocated'],['2','departments moved'],['3 wks','vs. 2-month plan']],
+  pts:['Coordinated facilities and IT teams on the move plan and timing.','Handled employee data (names, IDs, locations) with care for privacy.'],
+  tools:['Space management','Project planning','Excel']},
+ {id:'tooling-process',c:'program-management',e:'🛠️',t:'Tooling & Equipment Move Process Standard',org:'Boeing - Infosys',when:'2026',role:'Author',kpi:'Reusable process for every move',
+  sum:'Wrote the process document the team uses to plan and execute tooling and equipment moves, drawing on DMAIC (Define, Measure, Analyze, Improve, Control) methods learned from my manager.',
+  res:[['DMAIC','structure applied to moves'],['1','standard process for all teams']],
+  pts:['Documented each step from move request through verification and lessons learned.','Created process maps and flowcharts to make the steps easy to follow.'],
+  tools:['DMAIC','Process mapping','Gap analysis','Functional specifications']},
+ {id:'meridian-heights',c:'emba',e:'🏙️',t:'Meridian Heights Smart-City Plan – Executive Residency Challenge',org:'New England College · EMBA',when:'Fall 2026',role:'Team consultant (team “Pacemakers”)',kpi:'Finalist · 3-year plan',
+  sum:'A weekend consulting challenge: our team advised the City Manager of a 187,000-resident city recovering from a ransomware attack, then defended a six-slide, three-year plan to judges while new client information arrived mid-challenge. Our team reached the final round.',
+  res:[['Finalist','reached the final round of the challenge'],['3','root causes diagnosed: people, systems, priorities'],['4','sequenced moves: staff, connect, prioritize, deliver'],['$5.1M–$8.0M','3-year investment, with a $12M grant ask']],
+  pts:['Traced every symptom to a root cause: 15 of 17 IT roles filled for 2,100 employees, 23% of service requests misrouted, and $27.4M of a $41.8M project wish list unfunded.','Recommended four moves in a deliberate order: staff the critical gaps (24/7 security coverage, clear a 340-ticket backlog), connect departments through one SAP workflow and a daily 15-minute huddle, rank every project by impact, risk and cost, and deliver in 90-day stages.','Built a Stabilize → Improve → Scale roadmap with success measures and a risk plan for workforce burnout, change resistance and departmental pushback.','Adapted the plan live when the client released a security alert and a $920K budget cut: protected security and SAP work and paused the rest.'],
+  tools:['Consulting','Root-cause analysis','Prioritization','Change management','Cybersecurity','Roadmapping']},
+ {id:'google-ai-strategy',c:'emba',e:'🔎',t:'Google’s AI Strategy – Research Presentation & SWOT',org:'New England College · EMBA',when:'Nov 2026',role:'Researcher & presenter',kpi:'Strategic framework & SWOT',
+  sum:'Research question: how has Google turned AI from a research strength into a company-wide advantage, and can it protect its core Search business? I built my own framework to analyze the strategy layer by layer and assessed it with a SWOT analysis.',
+  res:[['4','layers Google owns: chips, models, cloud, products'],['5','business areas examined'],['3','takeaways for managers']],
+  pts:['Mapped Google’s “full-stack” approach, from its own TPU chips and Gemini models to Google Cloud and consumer products, and why owning every layer lowers the cost of each AI answer.','Linked Google’s AI moves to three business problems: the threat to Search, the high cost of running AI and enterprise demand for AI tools.','Built a SWOT weighing strengths such as reach and an integrated stack against pressures like lower ad revenue from AI answers, heavy infrastructure spending, antitrust risk and rising energy use.','Concluded with lessons for managers: build AI into products you already have, control costs before you scale, and plan for the part of your business AI may disrupt.'],
+  tools:['Strategy analysis','SWOT','Industry research','Presentation']},
+ {id:'retention-strategy',c:'emba',e:'🤝',t:'Employee Commitment & Retention Strategy – Board Presentation',org:'New England College · EMBA',when:'Sep 2026',role:'Presented as the company’s CEO',kpi:'Cut turnover 25% → 17% · ~6.5x ROI',
+  sum:'Playing the CEO of a growth-stage tech startup losing one in four employees a year, I asked the board to fund a 12-month, $250,000 “Connect & Commit” program built on organizational commitment research.',
+  res:[['25% → 17%','voluntary turnover target in 12 months'],['$250K','program budget across 6 levers'],['~6.5x','estimated year-one return in avoided replacement cost']],
+  bars:[['Remote connection',70000],['Career growth & mobility',55000],['Onboarding & mentorship',50000],['Manager development',45000],['Recognition platform',20000],['Measurement',10000]],barsTitle:'Budget allocation',fmt:'usd',
+  pts:['Chose affective commitment (“I want to stay”) as the main lever over continuance and normative commitment, because it is the form most linked to performance and extra-mile effort.','Designed four initiatives: managers as commitment champions, a 90-day onboarding path with mentors, company-funded skill growth and internal mobility, and connection programs for the 30–40% remote workforce.','Gave remote connection the largest share of the budget to close the commitment gap that distributed work creates.','Defined leading and lagging measures (affective commitment scores, eNPS, promotion pace and turnover) so the board could course-correct mid-year.'],
+  tools:['Organizational behavior','Retention strategy','Budgeting','Executive presentation']},
+ {id:'ecosmart-org-design',c:'emba',e:'🏗️',t:'Organizational Redesign for EcoSmart Technologies',org:'New England College · EMBA · MG5415',when:'Nov 2026',role:'Case analysis',kpi:'7 → 5 management levels',
+  sum:'EcoSmart outgrew the functional structure it had when it was small: decisions waited weeks for an executive meeting and no one below the CEO owned a product end to end. I audited the structure and proposed a redesign with a phased rollout.',
+  img:['ecosmart-proposed.png','Proposed hybrid structure: three product divisions with shared services and a platform group.'],
+  res:[['3','product divisions, each led by a general manager'],['7 → 5','management levels'],['4','rollout phases over 12 months']],
+  pts:['Audited six structural elements and found a tall, centralized, mechanistic design that slowed decisions (one EV charger release slipped about two months).','Proposed a hybrid functional-divisional structure: product divisions with their own product, engineering and marketing teams, plus shared manufacturing, finance, HR and legal.','Rejected a full matrix to avoid the role conflict of two equal bosses, and added a monthly division council for coordination.','Planned a pilot-first rollout with measures for decision speed, release slips, cross-team handoffs and employee satisfaction.'],
+  tools:['Organizational design','Change management','Process analysis']},
+ {id:'boeing-organigraph',c:'emba',e:'🕸️',t:'From Org Chart to Organigraph: How Scheduling Work Really Flows',org:'New England College · EMBA · MG5415',when:'Nov 2026',role:'Applied analysis of my own role',kpi:'Chain, hub and web',
+  sum:'An org chart shows who reports to whom, not how a tool move gets done. I redrew my scheduling work as an organigraph to show where coordination and decisions actually happen.',
+  img:['organigraph.png','Organigraph of the rate-optimization scheduling work: the master schedule as hub, the move sequence as chain, and direct problem-solving links as a web.'],
+  res:[['3','organigraph forms used: chain, hub, web'],['8','groups connected through the master schedule']],
+  pts:['Mapped the six-step chain every tool move follows, from planning to production at the new rate.','Showed the integrated master schedule as the hub that ties together program teams, tooling, facilities, IT, supply chain and shop-floor leads.','Explained how the informal web of project managers delivered the 767 and 787 schedule pull-ins faster than the formal approval chain could.','Recommended a weekly schedule review for routine conflicts, with only milestone changes escalated, and documented schedule logic so the hub does not depend on one person.'],
+  tools:['Organigraphs','Program management','Stakeholder mapping']},
+ {id:'team-effectiveness-audit',c:'emba',e:'👥',t:'Team Effectiveness Audit for InnovateX',org:'New England College · EMBA · MG5415',when:'Nov 2026',role:'Case analysis',kpi:'IPO model diagnosis',
+  sum:'InnovateX had strong individual engineers on teams that kept missing deadlines. I diagnosed the problem as teaming, not talent, using the Input-Process-Output model, and proposed evidence-based fixes.',
+  res:[['4','input → process → output failure chains traced'],['4','intervention areas recommended'],['90 days','review point with clear measures']],
+  pts:['Separated taskwork from teamwork and found weak planning, little progress tracking and unresolved conflict.','Identified process losses (coordination loss, production blocking, social loafing) and communication barriers (noise, low-richness channels, no shared definition of “done”).','Assessed team states: low potency after repeated slips, and early groupthink risk from low psychological safety.','Recommended team charters, RACI ownership, psychological-safety practices and targeted team training, reviewed after 90 days.'],
+  tools:['Team diagnostics','Organizational behavior','Communication']},
+ {id:'pestle-analysis',c:'emba',e:'🌐',t:'PESTLE Analysis of an IT Services Team in Aerospace',org:'New England College · EMBA · MG5125',when:'Oct 2026',role:'Applied analysis of my own team',kpi:'6 external forces, 3 recommendations',
+  sum:'As a contractor placed at Boeing, my team is shaped by two companies and two industries. I scanned the political, economic, social, technological, legal and environmental forces acting on our data analytics and scheduling work.',
+  res:[['6','PESTLE forces assessed'],['3','recommendations for leadership']],
+  pts:['Political and legal: increased FAA oversight, tariffs, visa policy and export controls (ITAR and EAR) that shape documentation and onshore/offshore staffing.','Economic and social: strong aircraft demand against financial strain, workforce relations and knowledge transfer as experienced workers retire.','Technological: real-time reporting expectations and AI that could spot schedule risk earlier but also change how many analysts a team needs.','Recommended building compliance steps into schedules from day one, investing in AI and data-quality skills, and treating communication with affected employees as core to every relocation.'],
+  tools:['PESTLE','Environmental scanning','Strategy']},
+ {id:'negotiation-presentation',c:'emba',e:'⚖️',t:'Power, Influence & Culture in Negotiation',org:'New England College · EMBA · MG5415',when:'Dec 2026',role:'Presenter',kpi:'15-slide recorded presentation',
+  sum:'An integrated analysis of how leverage, persuasion and culture shape negotiation outcomes, with practical tactics for negotiating from a weaker position and across cultures.',
+  res:[['5','sources of power analyzed'],['2','routes to persuasion (central and peripheral)'],['3','strategies matched to cultural familiarity']],
+  pts:['Compared “power over” and “power with”, and the five sources of power: informational, personality, position, relationship and contextual (including BATNA).','Applied the dual-process model of persuasion to message content, structure and delivery.','Laid out tactics for less powerful negotiators: strengthen the BATNA, build coalitions, control the agenda and break big deals into smaller steps.','Used research on U.S.–Japanese negotiations and dignity, face and honor cultures to show how cultural mismatches lose value, and how cultural intelligence recovers it.'],
+  tools:['Negotiation','Influence','Cross-cultural communication','Presentation']},
+ {id:'leadership-development-plan',c:'emba',e:'🌱',t:'My Leadership Development Plan',org:'New England College · EMBA · MG5125',when:'Dec 2026',role:'Self-assessment',kpi:'Plan for a TPM career',
+  sum:'A candid look at my leadership style and a one-year plan to grow into a Technical Program Manager. My philosophy: set a clear direction, listen before deciding, and grow people while delivering results.',
+  res:[['2','theories guiding my growth: transformational and servant'],['4','development goals with yearly measures']],
+  pts:['Assessed my style as task-oriented and decisive, strong at planning, deadlines and data, and still developing in the people side of leadership.','Chose transformational leadership to lead with purpose, and servant leadership to remove blockers for teams I do not manage directly.','Used Authentic Leadership and Emotional Intelligence results to set goals for balanced processing, relational transparency, interpersonal skills and stress management.','Turned each goal into concrete habits, such as asking two stakeholders (one likely to disagree) before major schedule decisions, and asking a mentor for feedback every two months.'],
+  tools:['Leadership','Self-assessment','Emotional intelligence','Coaching']},
+ {id:'supply-chain-bi',c:'dashboards',e:'📦',t:'Supply Chain Power BI Reporting Suite',org:'Boeing - Infosys',when:'Oct 2025 – Jun 2026',role:'Data Analyst',kpi:'~5 hrs/week saved per user',
+  sum:'Built Power BI dashboards for the Supply Chain Management department, replacing manual reporting with a single trusted model.',
+  res:[['20+','regular users'],['~5 hrs','saved per user, per week']],
+  pts:['Designed star-schema data models (fact and dimension tables) for fast, consistent reporting.','Implemented row-level security (RLS) so each team sees only its own data.','Gave 20+ regular users self-serve answers they previously assembled by hand.'],
+  tools:['SQL','Power BI','DAX','Star schema','Row-level security']},
+ {id:'london-bike-rides',c:'dashboards',e:'🚲',t:'London Bike Share Demand Dashboard',org:'Tableau portfolio project',when:'2023',role:'Analyst',kpi:'17,414 hours · 19.9M rides',
+  sum:'An interactive Tableau dashboard showing when Londoners ride shared bikes and how weather and season change demand, built on two years of hourly rental data that I cleaned in Python.',
+  res:[['19.9M','rides analyzed (Jan 2015 – Jan 2017)'],['8 AM','weekday peak, about 3,900 rides an hour'],['78%','more rides per hour in summer than in winter']],
+  heat:[[212, 120, 75, 49, 52, 112, 537, 1760, 3505, 1803, 914, 925, 1158, 1223, 1179, 1281, 1690, 3131, 2991, 1760, 1076, 698, 498, 312], [168, 102, 65, 42, 47, 119, 657, 2129, 4098, 2004, 983, 919, 1172, 1211, 1151, 1265, 1778, 3365, 3286, 1928, 1181, 826, 607, 378], [203, 117, 68, 46, 47, 116, 639, 2098, 4045, 2043, 1004, 941, 1209, 1242, 1165, 1280, 1781, 3364, 3282, 1961, 1210, 849, 662, 435], [213, 126, 84, 54, 52, 118, 646, 2102, 4094, 2144, 1059, 994, 1281, 1309, 1248, 1369, 1858, 3266, 3144, 1897, 1192, 847, 674, 497], [282, 176, 114, 75, 63, 116, 543, 1753, 3572, 1996, 1061, 1065, 1353, 1401, 1319, 1459, 1904, 3033, 2554, 1582, 1010, 725, 634, 556], [460, 356, 255, 180, 122, 93, 124, 249, 493, 873, 1258, 1626, 1921, 2048, 2097, 2154, 2049, 1846, 1558, 1262, 912, 656, 599, 567], [499, 410, 297, 214, 131, 101, 117, 178, 340, 702, 1181, 1596, 1940, 2101, 2139, 2141, 2030, 1814, 1600, 1173, 838, 589, 477, 336]],
+  pts:['Downloaded the dataset with the Kaggle API, renamed columns to readable names and converted humidity to a fraction.','Mapped numeric weather and season codes to labels (clear, broken clouds, rain, snowfall and so on), then exported a clean Excel file for Tableau.','Built 5 views on one dashboard: total rides, a moving average with adjustable window and date granularity, an hour-by-day heatmap, rides by hour and rides by weather.','Used parameters, sets and table calculations (WINDOW_AVG) so viewers can pick their own time range and smoothing.'],
+  code:'bikes.rename(new_cols_dict, axis=1, inplace=True)\nbikes.humidity_percent = bikes.humidity_percent / 100\nbikes.season = bikes.season.astype("str").map(season_dict)\nbikes.weather = bikes.weather.astype("str").map(weather_dict)\nbikes.to_excel("london_bikes_final.xlsx", sheet_name="Data")',
+  tools:['Tableau','Python','pandas','Kaggle API','Moving averages']},
+ {id:'adventure-works-powerbi',c:'dashboards',e:'📈',t:'Adventure Works Product Sales Report',org:'Coursera · Microsoft Power BI course',when:'',role:'Report builder',kpi:'One-page Power BI sales report',
+  sum:'A one-page Power BI report that lets a sales manager see what sells, by category, color, size and month, at a glance.',
+  res:[['4','visuals answering four sales questions'],['1','date hierarchy for month-by-month drill-down']],
+  pts:['Charted sales by product category and subcategory to show which lines drive revenue.','Compared sales by product color over time with a stacked area chart and by size with a share chart.','Built a monthly sales trend using Power BI’s date hierarchy.','Laid the page out so the key questions read top to bottom.'],
+  tools:['Power BI','Data visualization','Date hierarchy']},
+ {id:'phycare-dashboards',c:'dashboards',e:'🏥',t:'Healthcare Compliance Dashboards for Leadership',org:'PhyCare Solutions',when:'Jun 2020 – Jul 2021',role:'Data Analyst',kpi:'Leadership-ready compliance view',
+  sum:'Built Power BI dashboards that gave leadership a clear view of compliance across patient and billing data, handled under HIPAA.',
+  res:[['30%','faster queries after PostgreSQL tuning'],['HIPAA','patient & billing data']],
+  pts:['Turned compliance findings into dashboards leaders could review at a glance.','Optimized PostgreSQL queries feeding the reports, cutting query time by 30%.','Ran data validation checks before each refresh.'],
+  tools:['SQL (PostgreSQL)','Power BI','Data validation','HIPAA']},
+ {id:'sap-migration',c:'data-quality',e:'🛢️',t:'SAP to SQL Server Migration Validation',org:'Occidental Petroleum',when:'Dec 2024 – Mar 2025',role:'Data Analyst',kpi:'~800K records validated',
+  sum:'Validated data landing in Microsoft SQL Server during an SAP migration, using SAP as the main reference. Our team of 3 split the work into batches and spot-checked every one before records moved on.',
+  res:[['~800K','records validated'],['8% → <1%','exception rate, first to last loads'],['70–75%','less validation time']],
+  pts:['Built a reusable Excel template matching the SAP table format, feeding automated checks in Spotfire.','Only records that passed checks were sent into SQL Server.','Found and fixed duplicate vendor records, missing cost-center codes, date-format mismatches and swapped latitude/longitude values (about 3 in 10 location records).','Flagged conflicts between SAP and source paperwork, such as purchase orders, for review rather than overriding them.'],
+  tools:['SQL (SQL Server)','Spotfire','SAP','Excel','Data quality']},
+ {id:'hr-data-pipeline',c:'data-quality',e:'🗂️',t:'Unifying Scattered HR Data into One Employee Record',org:'DataCamp guided project',when:'',role:'Data analyst',kpi:'4 sources · 3 formats → 1 clean file',
+  sum:'A growing company kept employee data in scattered CSV, Excel and JSON files. I built a repeatable Python script that merges them into one reference file for the Head of People Operations, then proposed a proper database design.',
+  res:[['4','sources merged: offices, addresses, emergency contacts, roles'],['3','file formats: CSV, Excel, JSON'],['1','clean reference file, indexed by employee ID']],
+  pts:['Loaded office addresses from CSV, employee addresses from Excel, and an emergency-contact sheet whose header had been deleted, restoring the column names after confirming them with HR.','Read role, team and salary data from a JSON export keyed by employee ID.','Merged everything with left joins on employee ID and country, dropped duplicate name columns, renamed fields to People Ops standards and reordered them.','Derived an On-site / Remote status from office assignment, set the employee ID as the index and exported the final file so People Ops can rerun one script.','Recommended the next step: one SQL database with separate joinable tables (people, roles, contacts, offices) and views for non-technical users, so role changes do not break the record.'],
+  code:'df_emergency_contacts = pd.read_excel("employee_information.xlsx",\n                                      sheet_name=1, header=None)\ndf_employee_roles = pd.read_json("employee_roles.json", orient="index")\n\ndf_employees = (df_employee_addresses\n    .merge(df_emergency_contacts, how="left", on="employee_id")\n    .merge(df_employee_roles, how="left", left_on="employee_id",\n           right_on=df_employee_roles.index)\n    .merge(df_office_addresses, how="left",\n           left_on="employee_country", right_on="office_country"))',
+  tools:['Python','pandas','Data integration','Excel','JSON','Database design']},
+ {id:'phycare-cohort',c:'data-quality',e:'🔎',t:'Patient Compliance Cohort Analysis',org:'PhyCare Solutions',when:'Dec 2019 – Jul 2021',role:'Data Analyst Intern → Data Analyst',kpi:'Found compliance gaps & savings',
+  sum:'Ran cohort analysis on patient and billing data to uncover compliance issues and opportunities for cost savings.',
+  res:[['Cohorts','compared over time'],['R','regression & hypothesis tests']],
+  pts:['Segmented patients into cohorts to compare behavior and compliance over time.','Tested findings with regression and hypothesis testing in R.','Shared results with leadership through Power BI.'],
+  tools:['SQL (PostgreSQL)','Cohort analysis','R','Power BI']},
+ {id:'cough-detector',c:'machine-learning',e:'🎙️',t:'COVID-19 Cough Detection – Virufy Capstone',org:'Virufy (Nonprofit), Remote · University of Colorado Boulder',when:'Jan 2023 – Dec 2024',role:'Data Scientist, Volunteer (capstone team of 4)',kpi:'Baseline CNN: AUC 0.77, sensitivity 0.76',
+  sum:'Our graduate capstone team worked with Virufy, a volunteer nonprofit advised by Stanford researchers, to detect COVID-19 from recorded coughs so a free phone app could screen people anywhere. We explored the data, reproduced Virufy’s CNN as a baseline and researched ways to improve it.',
+  res:[['12,657','cough recordings (10,111 train, 2,546 validation)'],['0.77','AUC of the reproduced CNN baseline'],['76%','sensitivity, our priority metric']],
+  bars:[['AUC',0.77],['Sensitivity',0.76],['Accuracy',0.67],['Specificity',0.65]],barsTitle:'Baseline CNN results (validation set)',
+  pts:['Explored the metadata and audio, finding an uneven demographic split (about 64% male, 36% female) and that most metadata fields had little link to a COVID result.','Converted cough audio into spectrograms (STFT and mel-spectrograms) and trimmed or padded clips to a common length.','Reproduced Virufy’s CNN classifier and chose sensitivity as the main metric, because missing a true positive is the costliest error.','Researched audio transformers to improve classification and GANs to generate extra positive samples for the imbalanced data, and worked on loudness normalization because coughs were recorded at different distances.','Worked under Virufy’s NDA and collaborated through their Slack with volunteers from 20 countries, reporting progress weekly and at a project checkpoint.'],
+  tools:['Python','CNN','Audio spectrograms','Audio transformers','GANs','Jira']},
+ {id:'loan-interest-rate',c:'machine-learning',e:'🏦',t:'Predicting Loan Interest Rates',org:'Machine learning project',when:'',role:'Data scientist',kpi:'XGBoost RMSE 3.9 points',
+  sum:'Predicts the interest rate a borrower will be offered from their application and credit history, using 10,000 peer-to-peer loans (7,000 to train, 3,000 to score).',
+  res:[['7,000','training loans, 43 raw fields'],['94','model features after cleaning and encoding'],['3.9','XGBoost RMSE (rate points, avg rate 12.5%)']],
+  bars:[['Linear regression',4.06],['XGBoost',3.88]],barsTitle:'Error on held-out loans (RMSE, rate points) – lower is better',fmt:'num',
+  pts:['Profiled every field, dropped columns more than 50% empty and a free-text job title with 3,535 unique values.','Found outliers with box plots and the IQR rule, removed extreme records, then imputed missing values (mode for discrete, median for skewed continuous fields).','Merged “Source Verified” into “Verified” income status, one-hot encoded categories and dropped one dummy per group to avoid redundancy.','Trained linear regression and a tuned XGBoost regressor on a 70/30 split, then applied the same cleaning pipeline to the 3,000-loan scoring file.'],
+  code:'reg = LinearRegression().fit(X_train, y_train)\nrmse_lr = mean_squared_error(y_test, reg.predict(X_test), squared=False)   # 4.06\n\nregressor = xgb.XGBRegressor(learning_rate=0.01, ...).fit(X_train, y_train)\nrmse_xgb = mean_squared_error(y_test, regressor.predict(X_test), squared=False)   # 3.88',
+  tools:['Python','pandas','scikit-learn','XGBoost','Feature engineering']},
+ {id:'attendance-forecast',c:'machine-learning',e:'📈',t:'Campus Attendance & Resource Forecasting',org:'University of Colorado Boulder',when:'Jan – Aug 2022',role:'Data Analyst (Graduate Student Role)',kpi:'+10% forecast accuracy',
+  sum:'Built linear regression models to forecast attendance and resource needs, helping the university plan staffing and spending.',
+  res:[['+10%','forecast accuracy'],['20%','cost optimization'],['15%','efficiency gain via Power BI']],
+  pts:['Modeled attendance trends with linear regression.','Turned forecasts into Power BI reports for planners.'],
+  tools:['Linear regression','Forecasting','Power BI']},
+ {id:'sentiment',c:'machine-learning',e:'💬',t:'Student Review Sentiment Analysis',org:'University of Colorado Boulder',when:'2022',role:'Data Analyst (Graduate Student Role)',kpi:'5% fewer student queries',
+  sum:'Analyzed the sentiment of student reviews to find recurring pain points, then fed the findings back to the teams who could fix them.',
+  res:[['5%','fewer student queries']],
+  pts:['Scored review sentiment to surface the most common complaints.'],
+  tools:['NLP','Sentiment analysis']},
+ {id:'revenue-forecast',c:'machine-learning',e:'💵',t:'Healthcare Revenue Forecasting in SAS',org:'PhyCare Solutions',when:'2020 – 2021',role:'Data Analyst',kpi:'+5% forecast accuracy',
+  sum:'Improved revenue forecasts for a healthcare services company using forecasting models in SAS.',
+  res:[['+5%','forecast accuracy']],
+  pts:['Built and tuned forecasting models in SAS.','Validated inputs to keep forecasts reliable.'],
+  tools:['SAS','Forecasting','Data validation']},
+ {id:'cereal-regression',c:'academic',e:'🥣',t:'Customer Preference Modeling – Multiple Regression in R',org:'University of Colorado Boulder · Customer Analytics',when:'2022',role:'Graduate coursework',kpi:'R² 0.10 → 0.86',
+  sum:'Consumers were mailed raisin bran samples with different raisin counts, sugar levels and flake styles, then rated how appetizing each one was on a 1–7 scale. I explored the 180 ratings and built five regression models, step by step, to explain and predict what consumers prefer.',
+  res:[['0.86','R² of the final model (from 0.10)'],['+1.57','rating points for crunchy flakes'],['~25 g/oz','sugar level consumers like best'],['6.84 / 7','top predicted rating for a new recipe']],
+  bars:[['Raisins only',0.096],['+ sugar, crunch',0.565],['+ age group',0.646],['+ age × raisins',0.659],['+ sugar² (final)',0.856]],
+  pts:['Summarized and visualized the data (describe, correlations, histograms, average rating by each factor).','Added predictors one at a time and compared R² and adjusted R² to choose the best model.','Coded age as a categorical factor, added an age × raisins interaction and a squared sugar term to capture an inverted-U preference.','Found that preference for sugar peaks at about 25 g/oz, crunchy flakes add about 1.6 points, and older consumers rate higher but care less about extra raisins.','Predicted ratings for four new recipes. A crunchy version with 20 raisins and 30 g/oz sugar scored highest at 6.84 out of 7.'],
+  code:'LM_5 <- lm(rating ~ raisins + sugar + crunch + factor(age)\n           + factor(age):raisins + I(sugar^2), data = df)\nsummary(LM_5)   # Adjusted R-squared: 0.8488\n\npredict(LM_5, newdata = test_df)\n#     1     2     3     4\n# 4.214 5.366 5.690 6.842',
+  tools:['R','Linear regression','Interaction terms','psych','Customer analytics']},
+ {id:'workout-activity-recognition',c:'computer-vision',e:'🏋️',t:'Workout Activity Recognition from Video',org:'Computer vision project',when:'Mar 2022',role:'Data scientist',kpi:'99.7% on frame windows · 77% on a new video',
+  sum:'Can a model tell, second by second, whether someone in a workout video is resting or exercising, and whether they are standing or on the floor? I extracted body keypoints from every frame with Google’s MoveNet MultiPose model, then trained an XGBoost classifier on the movement data.',
+  res:[['1,111','annotated workout videos'],['558,877','video frames of pose data'],['99.7%','test accuracy with 75-frame windows'],['76.5%','per-second accuracy on an unseen 5-minute workout']],
+  bars:[['1 frame',0.9694],['10 frames',0.9767],['25 frames',0.9866],['45 frames',0.9933],['75 frames',0.9973]],barsTitle:'Accuracy by frame-window size (test split)',fmt:'pct1',
+  timeline:{act:'is19,ws92,wt2,wl59,wt2,ws90,is2,ws28,wl8',pred:'is20,ws17,is2,ws12,is7,ws7,is5,ws10,is3,ws7,is4,ws16,wl60,is30,ws27,is2,ws48,is5,wl1,ws5,is1,wl13'},
+  pts:['Matched second-by-second human annotations for 1,114 clips to their videos and grouped more than 100 raw action labels (jumping jacks, squats, planks and more) into 5 classes: idle standing, idle lying down, workout standing, workout lying down and workout transition.','Ran MoveNet MultiPose from TensorFlow Hub on every frame and saved the x and y coordinates of 17 body keypoints.','Balanced rare classes with SMOTE oversampling (idle lying down was under 1% of frames) and averaged keypoints over windows of 1 to 75 frames.','Tested on a full 5-minute workout the model had never seen: predicted each second, smoothed one-second flips, compared the result against manual labels and wrote the predicted label onto the video with OpenCV.','What I learned: a random frame-level split puts near-identical neighboring frames in both training and test sets, so the unseen-video result (76.5%, or 79.5% for idle vs. workout) is the realistic number. Next step: split train and test by video.'],
+  code:'results = movenet(input_img)\nkeypoints = results["output_0"].numpy()[:, :, :51].reshape((6, 17, 3))\npoints.append(keypoints[0][:, :2].flatten())   # 17 (y, x) pairs\n\nmodel = XGBClassifier()\nmodel.fit(X_train, y_train)',
+  tools:['Python','TensorFlow Hub','MoveNet','OpenCV','XGBoost','SMOTE','MoviePy']},
+ {id:'drug-review-sentiment',c:'nlp-ai',e:'💊',t:'Patient Sentiment in 215,000 Drug Reviews',org:'Independent project',when:'',role:'Data analyst',kpi:'75% positive · ratings split at the extremes',
+  sum:'Explored the UCI Drug Review dataset, where patients rate medications from 1 to 10 and describe their experience, to see which conditions and drugs people write about most and how they feel about them.',
+  res:[['215,063','patient reviews analyzed'],['75.1%','labeled positive (rating 5 or higher)'],['10 and 1','the two most common ratings']],
+  bars:[['Rating 10',68005],['Rating 1',46901],['Rating 9',36708],['Rating 8',25046]],barsTitle:'Most common ratings (number of reviews)',fmt:'int',
+  pts:['Combined the train and test files into one 215,063-review dataset and checked types and missing values (about 1,200 reviews had no condition).','Charted the rating distribution and found reviews cluster at the extremes: 10 and 1 are the two most common scores.','Identified the most-reviewed conditions (birth control leads) and the drugs most often rated 1 out of 10.','Labeled each review positive or negative from its rating, compared word clouds for each group and tracked review volume by year, month and day.'],
+  code:'data = pd.concat([df, test])\ndata.loc[data["rating"] >= 5, "Review_Sentiment"] = 1\ndata.loc[data["rating"] < 5, "Review_Sentiment"] = 0\ndata["Review_Sentiment"].value_counts()   # 161,491 positive / 53,572 negative',
+  tools:['Python','pandas','Seaborn','WordCloud','Text analytics']},
+ {id:'llm-prompting',c:'nlp-ai',e:'💬',t:'Prompt Engineering & Probing GPT-3.5',org:'University of Colorado Boulder · Natural Language Processing',when:'Nov 2023',role:'Graduate assignment',kpi:'Zero-shot tasks via the OpenAI API',
+  sum:'Explored how far a large language model can go with no training at all, just well-designed prompts. I called GPT models through the OpenAI API for sentiment classification and built a small helper for context-aware question answering.',
+  res:[['2','OpenAI endpoints used: completions and chat'],['0-shot','sentiment classification with no examples'],['1','reusable question-answering helper']],
+  pts:['Set up the OpenAI API and compared the older text-completion endpoint (text-davinci-002) with the chat endpoint (gpt-3.5-turbo) on the same sentiment prompt.','Learned zero-shot, one-shot and few-shot prompting, and how system messages shape a model’s role.','Wrote a function that passes background context plus a question to the model, and probed it on travel recommendations and explaining technical concepts.','Reported that the model gave well-organized, context-aware answers, and noted where long answers were cut off by the token limit.'],
+  code:'def ask_gpt3(question, context, model="gpt-3.5-turbo"):\n    prompt = [\n        {"role": "system", "content": "You are a helpful assistant."},\n        {"role": "user", "content": f"{context}\\n{question}"},\n    ]\n    response = openai.ChatCompletion.create(\n        model=model, messages=prompt, max_tokens=150)\n    return response["choices"][0]["message"]["content"].strip()',
+  tools:['Python','OpenAI API','Prompt engineering','NLP']},
+ {id:'ipl-eda-clustering',c:'ipl-analytics',e:'🔍',t:'IPL Exploratory Analysis & Batter Clustering',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate project',kpi:'3 clustering methods compared',
+  sum:'Before modeling, I explored 13 seasons of match and ball-by-ball data, then grouped batters by scoring style to show how a team could build a balanced batting lineup.',
+  res:[['103','wins for Mumbai Indians, the most of any team'],['263','highest first-innings total (Royal Challengers Bangalore)'],['146.6','top strike rate among leading run-scorers (AB de Villiers)']],
+  pts:['Cleaned and merged ball-by-ball and match files, keeping the 8 franchises that played consistently.','Compared toss wins, match wins and first- vs second-innings scores across teams.','Built a batter table (balls faced, runs, strike rate) and clustered players with hierarchical clustering, K-means and DBSCAN.','Chose 4 K-means clusters using the elbow and silhouette methods. DBSCAN found only one dense group, showing it was a poor fit for this data.'],
+  code:'model_4clust = KMeans(n_clusters=4, random_state=50)\nmodel_4clust.fit(batsmen[["Strike_Rate", "Runs"]])\nsns.scatterplot(x=batsmen["Strike_Rate"], y=batsmen["Runs"],\n                hue=model_4clust.labels_)',
+  tools:['Python','pandas','K-means','Hierarchical clustering','DBSCAN','Seaborn']},
+ {id:'ipl-association-rules',c:'ipl-analytics',e:'🏏',t:'IPL Toss & Match Outcomes – Association Rule Mining',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate project',kpi:'Apriori rules on 13 seasons',
+  sum:'Does winning the coin toss help a team win the match? I used market-basket analysis on Indian Premier League (IPL) match records from 2008 to 2020 to look for patterns between teams, toss winners and match winners.',
+  res:[['2008–2020','IPL seasons analyzed'],['Apriori','rule-mining algorithm'],['3 ways','rules ranked: support, confidence, lift']],
+  pts:['Selected the team, toss-winner and match-winner fields and relabeled each outcome (for example, “CSK_won_toss”, “CSK_won_match”) so they could be treated as items.','Shuffled rows, removed missing values and converted each match into a transaction.','Mined rules with the Apriori algorithm (minimum support 0.1, confidence 0.1) and ranked the top 20 by confidence, support and lift.','Visualized the strongest rules as an interactive network graph with arulesViz.'],
+  code:'transaction_df <- as(l, "transactions")\nrules <- apriori(transaction_df,\n                 parameter = list(support = .1, confidence = .1, minlen = 2))\ninspect(sort(rules, by = "lift")[1:20])\nplot(sort(rules, by = "support")[1:20], method = "graph", shading = "confidence")',
+  tools:['R','arules','arulesViz','Association rules','Market-basket analysis']},
+ {id:'ipl-winner-classification',c:'ipl-analytics',e:'🏆',t:'Match Winner Classification: 8 Models Compared',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate project',kpi:'Decision tree 83% · neural net 89%',
+  sum:'Using the 60 matches of the 2020 season, I trained eight classifiers to predict whether the first-listed team wins, then compared them on the same held-out matches.',
+  res:[['8','models trained and compared'],['0.82','best ROC-AUC when choosing tree depth (depth 2)'],['16 / 18','test matches right with the neural network']],
+  bars:[['Linear SVM',1.0],['Neural network',0.889],['Decision tree (entropy)',0.833],['SVM (polynomial)',0.833],['Decision tree (Gini)',0.778],['Multinomial NB',0.778],['Bernoulli NB',0.556],['SVM (RBF)',0.444]],
+  barsTitle:'Test accuracy by model',fmt:'pct',
+  pts:['Encoded teams, toss winner and toss decision, and built a binary target (team 1 won or not).','Trained decision trees (entropy and Gini), Multinomial and Bernoulli Naive Bayes, three SVM kernels and a Keras neural network (200 epochs).','Discretized team scores with a shallow decision tree and picked the depth by cross-validated ROC-AUC.','Read the results critically: the perfect linear SVM score was a warning sign, because final scores and win margin were among the inputs. My next version predicts from pre-match features only and uses cross-validation.'],
+  tools:['Python','scikit-learn','Keras','SVM','Naive Bayes','Decision trees','R (party, rpart)']},
+ {id:'ipl-score-prediction',c:'ipl-analytics',e:'📈',t:'Live Innings Score Prediction',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate project',kpi:'XGBoost RMSE 11.9 runs',
+  sum:'Predicts a team’s final innings score while the match is still being played, from the score, wickets and momentum so far. I compared six regression models and recorded a video walkthrough of the project.',
+  res:[['6','regression models compared'],['11.9','XGBoost RMSE (runs, cross-validated)'],['2020','season held out for testing']],
+  bars:[['Ridge regression',27.77],['Lasso regression',27.52],['XGBoost',11.90]],barsTitle:'Error (RMSE, runs) – lower is better',fmt:'num',
+  video:'ipl-score-prediction.mp4',
+  pts:['Merged ball-by-ball records with match details and kept the 2015–2020 seasons for current team strength.','Engineered a home-ground advantage feature (batting home, bowling home or neutral) plus running score and wicket totals for every ball.','One-hot encoded teams, innings and venue advantage, and split by season (train 2015–2019, test 2020) to mimic real forecasting.','Trained linear regression, decision tree, ridge, lasso, random forest and XGBoost models. XGBoost gave the lowest error.'],
+  code:'def getHomeGroundAdvantageStatus(battingTeam, bowlingTeam, city):\n    if team_homeground_dict[battingTeam] == city:\n        return "battingTeamHA"\n    elif team_homeground_dict[bowlingTeam] == city:\n        return "bowlingTeamHA"\n    return "neutralHA"',
+  tools:['Python','pandas','scikit-learn','XGBoost','Feature engineering','Regression']},
+ {id:'bilstm-text-classifier',c:'nlp-ai',e:'📝',t:'Text Classification with a Bidirectional LSTM',org:'Deep learning project',when:'Graduate studies',role:'Model builder',kpi:'2-layer BiLSTM in PyTorch',
+  sum:'Built and trained a deep learning model in PyTorch that reads a piece of text and sorts it into one of two classes.',
+  res:[['15,138','word vocabulary'],['50-d','word embeddings'],['2 × 128','BiLSTM layers × hidden units']],
+  pts:['Turned text into word indexes and learned a 50-dimension embedding for each of 15,138 words.','Fed embeddings through a 2-layer bidirectional LSTM so the model reads each sentence forwards and backwards.','Added dropout to reduce overfitting, then a linear layer with log-softmax for the two output classes.','Saved model checkpoints after each training epoch.'],
+  code:'Embedding(15138, 50)\n  → LSTM(50, 128, num_layers=2, bidirectional=True)\n  → Dropout\n  → Linear(256, 2)\n  → LogSoftmax',
+  tools:['Python','PyTorch','LSTM','NLP','Deep learning']},
+ {id:'excel-pl-model',c:'academic',e:'🚲',t:'Adventure Works Product Profit & Loss Model in Excel',org:'Excel coursework',when:'2022',role:'Analyst',kpi:'$112.6M revenue · 33.3% margin',
+  sum:'Built a profit and loss model for 197 bicycle products (bikes, components, clothing and accessories). One input cell for the per-item shipping rate drives every cost, price and profit figure in the sheet.',
+  res:[['197','products modeled'],['$112.6M','total revenue'],['$37.5M','total profit'],['33.3%','profit margin']],
+  pts:['Calculated purchase cost, shipping cost and total cost for each product.','Set retail price at a 150% markup on landed cost (wholesale plus shipping).','Used absolute references ($P$1) so changing the shipping rate updates all 1,300+ formulas at once.','Rolled everything up into total profit and profit margin at the top of the sheet.'],
+  code:'Purchase Cost   =F4*E4\nShipping Costs  =F4*$P$1\nTotal Costs     =G4+H4\nRetail Price    =(E4+$P$1)*150%\nRevenue         =K4*J4\nProfit          =L4-I4\nProfit Margin   =(L201-I201)/L201',
+  tools:['Excel','Financial modeling','Absolute references']},
+ {id:'excel-inventory-reporting',c:'academic',e:'📋',t:'Inventory & Regional Office Reporting in Excel',org:'Excel coursework',when:'2022',role:'Analyst',kpi:'391 products · 28 offices · 3 currencies',
+  sum:'Cleaned up and organized an Adventure Works inventory list and a regional office financial report so managers could find what needs attention fast.',
+  res:[['391','inventory records sorted & filtered'],['28','offices in the US, Japan and Germany'],['USD → ¥ / €','currency conversion']],
+  pts:['Sorted inventory by category, supplier and date entered, and filtered to spot discontinued items and stock below reorder level.','Used dynamic dates (TODAY()) so the list always shows how recently each item was added.','Formatted revenue, operating expense and profit figures for offices across 7 US states, Japan and Germany.','Converted US-dollar figures to Japanese yen and euros using an exchange-rate lookup sheet.'],
+  tools:['Excel','Sorting & filtering','Number formatting','Currency conversion']},
+ {id:'iris-kmeans',c:'academic',e:'🌸',t:'Iris Species Clustering with K-Means',org:'The Sparks Foundation data science task',when:'',role:'Analyst',kpi:'89% match to true species',
+  sum:'Can an algorithm group flowers into species without being told the answers? I clustered 150 iris flowers by their sepal and petal measurements using K-means, then checked the clusters against the real species labels.',
+  res:[['150','flowers, 4 measurements each'],['134 / 150','placed with their true species (89%)'],['50 / 50','setosa grouped perfectly']],
+  pts:['Loaded the Iris dataset with scikit-learn and explored sepal and petal measurements with scatter plots.','Fit a K-means model with 3 clusters (up to 1,000 iterations) and added the predicted cluster to each row.','Compared clusters to the true species: setosa 50 of 50, versicolor 48 of 50, virginica 36 of 50.','Read the cluster centers to see that petal length and width separate the species best, while versicolor and virginica overlap.'],
+  code:'from sklearn.cluster import KMeans\nfrom sklearn.datasets import load_iris\n\nx = load_iris().data\nkmeans = KMeans(n_clusters=3, max_iter=1000).fit(x)\nkmeans.cluster_centers_\n# petal length by cluster: 1.46, 4.39, 5.74',
+  tools:['Python','scikit-learn','K-means','Unsupervised learning','Matplotlib']},
+ {id:'student-score-regression',c:'academic',e:'📚',t:'Predicting Exam Scores from Study Hours',org:'The Sparks Foundation data science task',when:'',role:'Analyst',kpi:'Test R² 0.83',
+  sum:'How well do study hours predict a student’s exam score? I wrote the cost function and gradient descent for linear regression by hand to understand how the model learns, then trained and tested a scikit-learn model on the same 25 students.',
+  res:[['0.83','R² on held-out test data'],['6.9','mean absolute error (points)'],['94.4','predicted score for 9.25 study hours']],
+  pts:['Coded the mean squared error cost function and the gradient descent update rule from scratch with pandas.','Plotted hours against scores to confirm a strong linear relationship.','Split the data 80/20 into training and test sets and fit scikit-learn’s LinearRegression.','Evaluated with MAE (6.9), RMSE (7.4) and R² (0.83), and compared actual and predicted scores side by side.'],
+  code:'def cost_function(theta1):\n    errors = [(x[i]*theta1 - y[i])**2 for i in range(n)]\n    return 0.5 * sum(errors) / n\n\nregressor = LinearRegression().fit(X_train, Y_train)\nmetrics.r2_score(Y_test, regressor.predict(X_test))   # 0.83',
+  tools:['Python','scikit-learn','Gradient descent','Linear regression','Seaborn']},
+ {id:'admissions-prediction',c:'academic',e:'🎓',t:'Student Admissions: Decision Tree, Naive Bayes & a Neural Network from Scratch',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate assignments',kpi:'98% fit with a hand-built network',
+  sum:'Several assignments on one summer-program admissions dataset (GPA, test score, writing score, work experience, state and gender). I predicted admit, decline or waitlist decisions with different methods and compared what each one revealed.',
+  res:[['0.88','information gain for test score (vs 0.36 for GPA)'],['34 / 34','applicants with test score ≥ 955 were admitted'],['98%','training accuracy of my NumPy neural network (62 of 63)']],
+  pts:['Calculated entropy and information gain by hand, confirming test score as the decision tree’s root split, then built the tree in R with rpart.','Ran Multinomial Naive Bayes in Python (45% accuracy across 3 classes) and read the class probabilities for each applicant.','Used exploratory analysis to find a clear rule the models missed: every applicant scoring 955 or above was admitted.','Wrote a neural network from scratch in NumPy (3 inputs, 4 hidden units, sigmoid activations, backpropagation) and compared results at 100, 300 and 500 epochs.'],
+  code:'self.z  = X @ self.W1 + self.b       # input → hidden\nself.h  = self.Sigmoid(self.z)\nself.z2 = self.h @ self.W2 + self.c  # hidden → output\noutput  = self.Sigmoid(self.z2)\n\n# backpropagation\nself.W1 -= LR * X.T @ (error @ self.W2.T * self.Sigmoid(self.h, deriv=True))',
+  tools:['Python','NumPy','R','rpart','Naive Bayes','Neural networks']},
+ {id:'titanic-association-rules',c:'academic',e:'🚢',t:'Titanic Survival Patterns – Association Rules',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate assignment',kpi:'Women 1.9× more likely to survive',
+  sum:'Cleaned the Titanic passenger list, including invalid entries such as text in the age and survival fields, and mined association rules between sex, port of embarkation and survival.',
+  res:[['889','valid passenger records'],['74%','of women survived (vs 19% of men)'],['1.94','lift for female ⇒ survived']],
+  pts:['Found and removed invalid values (for example “banana” as an age and “coffee” as a survival label).','Converted passengers into transactions and mined rules with Apriori in R.','Visualized the strongest rules as a network graph linking sex and survival.','Port mattered too: 55% of passengers who boarded at Cherbourg survived, compared with 34% from Southampton.'],
+  tools:['R','arules','arulesViz','Data cleaning']},
+ {id:'clustering-presentation',c:'academic',e:'🫧',t:'How Many Clusters? Elbow & Silhouette Methods',org:'University of Colorado Boulder · Machine Learning',when:'Sep 2022',role:'Co-presenter with Siri Devarapalli',kpi:'Team teaching presentation',
+  sum:'A class presentation explaining how to choose the number of clusters, demonstrated on the 150-flower Iris dataset in Python and R.',
+  res:[['2','methods taught: elbow and silhouette'],['2–5','cluster counts compared'],['Python + R','code shown in both']],
+  pts:['Explained distortion and inertia, and how the “elbow” in the curve suggests a good number of clusters.','Walked through the silhouette coefficient: how close each point is to its own cluster versus the nearest other cluster.','Plotted silhouette charts for 2 to 5 clusters with Yellowbrick to compare cluster quality.','Practiced the basics in an in-class exercise: Euclidean distance matrices, cosine similarity and K-means in R.'],
+  code:'model_2clust = KMeans(n_clusters=2, random_state=42)\nsil_visualizer = SilhouetteVisualizer(model_2clust)\nsil_visualizer.fit(df)\nsil_visualizer.show()',
+  tools:['Python','R','K-means','Silhouette analysis','Yellowbrick','Presenting']},
+ {id:'algorithms-practice',c:'academic',e:'🧮',t:'Algorithms Practice: Fibonacci & Caesar Cipher',org:'University of Colorado Boulder · Data Structures & Algorithms',when:'2022',role:'Coursework',kpi:'Recursion vs. dynamic programming',
+  sum:'Short programming exercises on algorithm efficiency and string manipulation in Python.',
+  res:[['O(2ⁿ) → O(n)','Fibonacci: recursion vs. dynamic programming'],['150,000th','Fibonacci number computed with DP'],['26','shifts tried by the brute-force cipher breaker']],
+  pts:['Implemented Fibonacci two ways and compared them: plain recursion slows sharply by n = 30, while a bottom-up dynamic programming version handles n = 150,000.','Wrote a Caesar cipher encoder and decoder over a 27-character alphabet (letters plus space).','Built a brute-force breaker that tries every shift and prints each candidate message.'],
+  code:'def fib_dp(n):\n    if n <= 1:\n        return n\n    fibo = [0, 1]\n    for _ in range(1, n):\n        fibo.append(fibo[-1] + fibo[-2])\n    return fibo[n]',
+  tools:['Python','Algorithms','Dynamic programming']},
+ {id:'teaching-algorithms',c:'academic',e:'🧑‍🏫',t:'Teaching Algorithms: BFS & DFS and a Live Bubble Sort',org:'University of Colorado Boulder · Data Structures & Algorithms',when:'2021',role:'Team member (team of 5) and video support',kpi:'Team presentation + class video',
+  sum:'Two team assignments about explaining algorithms to others: a presentation on graph search, and a short video in which classmates act out bubble sort holding numbered cards.',
+  res:[['2','graph algorithms explained: BFS and DFS'],['O(V + E)','time complexity walked through for both'],['1:41','bubble sort video (support role)']],
+  pts:['Explained breadth-first and depth-first search step by step, with Python implementations and their outputs.','Compared complexity (O(V + E) with an adjacency list, O(V²) with a matrix) and when to use each algorithm.','Connected the algorithms to real life: why a GPS explores nearby streets first (BFS) and how to escape a maze by following one wall (DFS).','Supported the production of a video that demonstrates bubble sort with people instead of code.'],
+  tools:['Algorithms','Graphs','Python','Presenting','Teamwork']},
+ {id:'stimulus-spending',c:'academic',e:'💵',t:'Did Stimulus Checks Boost Consumer Spending?',org:'University of Colorado Boulder · Data Science as a Field',when:'Sep 2021',role:'Team of 5 (with Aaron Davis, Rujula Nadipi, Swapnil Sethi and Ujas Shah)',kpi:'R² 0.63 across 4,488 state-weeks',
+  sum:'Our team asked whether the three COVID-19 stimulus checks raised consumer spending, using spending as a proxy for economic health. We combined six public datasets from the Opportunity Insights Economic Tracker and modeled weekly spending by state.',
+  res:[['6','datasets joined: spending, mobility, COVID, jobs, claims, employment'],['0.63','R² of the linear model'],['+13.4 pts','spending lift linked to the second check, the largest of the three']],
+  bars:[['Retail & recreation mobility',0.309],['Employment level',0.186],['Second check ($600)',0.134],['First check ($1,200)',0.045],['Third check ($1,400)',0.013]],barsTitle:'Model coefficients (effect on spending vs. pre-pandemic baseline)',fmt:'num3',
+  pts:['Joined daily card-spending, Google mobility, CDC COVID and employment data with weekly job-posting and unemployment-claims data by state and date.','Cleaned the merged data (NA handling, type fixes, removing zero-spend rows) and rolled daily figures up to weekly state averages.','Encoded each stimulus check as a before/after feature and fit a linear model controlling for mobility and employment. All five predictors were statistically significant.','Documented our own biases and the data’s (Android-skewed mobility data, check effects that never fade in our encoding) and recommended time-series models as a next step.'],
+  code:'mod <- lm(spend_all ~ gps_retail_and_recreation + emp +\n            first_check + second_check + third_check,\n          data = df_weekly)\nsummary(mod)   # Adjusted R-squared: 0.6321',
+  tools:['R','tidyverse','lubridate','ggplot2','Linear regression','R Markdown','Teamwork']},
+ {id:'covid-r-analysis',c:'academic',e:'🦠',t:'COVID-19 Trends in R – Johns Hopkins Data',org:'University of Colorado Boulder · Data Science as a Field',when:'2021',role:'Coursework',kpi:'Tidyverse pipeline + linear model',
+  sum:'Pulled the Johns Hopkins COVID-19 time series straight from GitHub, reshaped it into tidy data and compared states by cases and deaths per thousand residents.',
+  res:[['4','source files joined (global and US cases and deaths)'],['50+','US states and territories compared'],['1','linear model of deaths vs. cases per thousand']],
+  pts:['Reshaped wide daily columns into long format with pivot_longer, joined cases with deaths and added population from a lookup table.','Normalized by population (deaths per million, cases and deaths per thousand) so states of different sizes could be compared fairly.','Calculated daily new cases and deaths with lag(), and plotted national and state trends (New York, Arizona) on log scales.','Fit a linear model of deaths per thousand on cases per thousand and plotted predicted vs. actual values to see which states sat above or below the trend.'],
+  code:'US_state_totals <- US_by_state %>%\n  group_by(Province_State) %>%\n  summarize(deaths = max(deaths), cases = max(cases),\n            population = max(Population),\n            cases_per_thou  = 1000 * cases / population,\n            deaths_per_thou = 1000 * deaths / population)\n\nmod <- lm(deaths_per_thou ~ cases_per_thou, data = US_state_totals)',
+  tools:['R','tidyverse','ggplot2','lubridate','Linear regression']},
+ {id:'rock-paper-scissors',c:'web-dev',e:'✂️',t:'Rock Paper Scissors Browser Game',org:'Personal project',when:'In progress',role:'Developer',kpi:'HTML · CSS · JavaScript',
+  sum:'A small browser game I am building to practice front-end fundamentals: the player takes on the computer at rock, paper, scissors, with a live scoreboard and animated screens.',
+  res:[['3','files: HTML, CSS, JavaScript'],['2','screens: intro and match']],
+  pts:['Laid out the scoreboard, intro screen and match screen with semantic HTML and CSS flexbox.','Added a fade transition from the intro screen to the match when the player clicks “Let’s play”.','Started the game logic: listening for the player’s choice and generating the computer’s random pick.','Next: compare hands, update the score, animate the hands and announce the winner.'],
+  code:'const computerOptions = ["rock", "paper", "scissors"];\nconst computerNumber = Math.floor(Math.random() * 3);\n\nplayBtn.addEventListener("click", () => {\n  introScreen.classList.add("fadeOut");\n  match.classList.add("fadeIn");\n});',
+  tools:['HTML','CSS','JavaScript']}
+];
+const EXP=[['Program Manager (IMS)','Boeing - Infosys · Jul 2026 – Present'],['Data Analyst','Boeing - Infosys · Oct 2025 – Jun 2026'],['Data Analyst','Occidental Petroleum · Dec 2024 – Mar 2025'],['Data Scientist, Volunteer','Virufy (Nonprofit), Remote · Jan 2023 – Dec 2024'],['Data Analyst (Graduate Student Role)','University of Colorado Boulder · Jan – Aug 2022'],['Data Analyst','PhyCare Solutions · Jun 2020 – Jul 2021'],['Data Analyst Intern','PhyCare Solutions · Dec 2019 – May 2020']];
+const SK=[['SQL','MS SQL Server, PostgreSQL and Snowflake: joins, aggregation, data validation and source-to-target reconciliation, indexing and query tuning, star-schema modeling for Power BI'],
+ ['Program management','Integrated Master Scheduling, Agile/Scrum, DMAIC, risk & issue tracking, stakeholder management, gap analysis, process maps, functional specifications, Jira, Smartsheet'],
+ ['Data & analytics','Python (Pandas, NumPy, scikit-learn), R, SAS, Excel, deduplication, dimensional modeling, statistical modeling'],
+ ['BI & visualization','Power BI (DAX, RLS), Tableau, Spotfire, Looker, PowerPoint'],
+ ['Platforms','Snowflake, Azure, AWS, Microsoft Dynamics 365, Salesforce, SAP, Power Automate, Power Apps, Git/GitHub']];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GROUPS=[
+ {id:'pm',t:'Program Management',cats:['program-management'],lead:'Integrated master scheduling, cross-functional coordination and risk management on aerospace and defense programs.'},
+ {id:'sql',t:'SQL Projects',cats:['sql'],lead:CATS.find(c=>c.id==='sql').lead},
+ {id:'lead',t:'Strategy & Leadership',cats:['emba'],lead:'Consulting challenges, case analyses and research from my Executive MBA at New England College.'},
+ {id:'bi',t:'Analytics & BI',cats:['dashboards','data-quality'],lead:'Dashboards, data validation and data integration that people rely on every week.'},
+ {id:'ml',t:'Machine Learning & AI',cats:['machine-learning','computer-vision','nlp-ai','ipl-analytics'],lead:'Predictive models, computer vision, language models and a semester-long cricket analytics project.'},
+ {id:'course',t:'Coursework & Practice',cats:['academic','web-dev'],lead:'Graduate coursework and practice projects in R, Python, Excel and web development.'}];
+const FEAT=['boeing-ims','meridian-heights','sap-migration','supply-chain-bi','workout-activity-recognition','ipl-score-prediction'];
+const catT=id=>CATS.find(c=>c.id===id).t;
+const card=(p,lab=true)=>`<button class="card" data-id="${p.id}"><div class="cl">${lab?esc(catT(p.c)):''}${p.status==='planned'?'<em class="pill" style="font-style:normal">In progress</em>':''}</div><h3>${esc(p.t)}</h3><div class="org">${esc(p.org)}${p.when?' · '+esc(p.when):''}</div><div class="kpi">${esc(p.kpi)}</div><div class="tags">${p.tools.slice(0,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div></button>`;
+$('#feat').innerHTML=FEAT.map(id=>P.find(p=>p.id===id)).filter(Boolean).map(card).join('');
+const inG=g=>P.filter(p=>g.cats.includes(p.c)).sort((a,b)=>g.cats.indexOf(a.c)-g.cats.indexOf(b.c));
+let F='all';try{F=localStorage.getItem('pf')||'all'}catch(e){}
+if(F!=='all'&&!GROUPS.some(g=>g.id===F))F='all';
+const proof=CATS.find(c=>c.id==='sql').proof||[];
+function draw(){
+ $('#chips').innerHTML=[['all','All',P.length],...GROUPS.map(g=>[g.id,g.t,inG(g).length])].map(([id,t,n])=>`<button class="chip" data-f="${id}" aria-pressed="${F===id}">${esc(t)}<span>${n}</span></button>`).join('');
+ $('#groups').innerHTML=GROUPS.filter(g=>F==='all'||F===g.id).map(g=>`<div class="group" id="g-${g.id}"><h3>${esc(g.t)} <small>${inG(g).length}</small></h3><p class="lead">${esc(g.lead)}</p>${g.id==='sql'?`<div class="proof">${proof.map(([v,t,id])=>`<a href="#${id}"><b>${esc(v)}</b><span>${esc(t)}</span></a>`).join('')}</div>`:''}<div class="grid">${inG(g).map(p=>card(p,g.cats.length>1)).join('')}</div></div>`).join('');
+}
+draw();
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;F=a.dataset.go;try{localStorage.setItem('pf',F)}catch(err){}draw()});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;F=b.dataset.f;try{localStorage.setItem('pf',F)}catch(err){}draw();$('#chips').querySelector(`[data-f="${F}"]`).focus()});
+$('#tl').innerHTML=EXP.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
+$('#skills').innerHTML=SK.map(([a,b],i)=>`<div${i===0?' class="sk1"':''}><h4>${esc(a)}</h4><p>${esc(b)}</p></div>`).join('');
+
+const peek=$('#peek');let last=null;
+function open(id,push){const p=P.find(x=>x.id===id);if(!p)return close(false);const c=CATS.find(x=>x.id===p.c);
+ $('#pcat').textContent=c.t;
+ $('#pbody').innerHTML=`<h3 id="pt">${esc(p.t)}</h3>${p.status==='planned'?'<p class="plan">I’m still working on this one. Below is my plan and a first draft of the main query. I’ll add results when it’s done.</p>':''}<dl class="props"><dt>Organization</dt><dd>${esc(p.org)}</dd><dt>Role</dt><dd>${esc(p.role)}</dd>${p.when?`<dt>Dates</dt><dd>${esc(p.when)}</dd>`:''}<dt>Tools</dt><dd><div class="tags" style="padding:0">${p.tools.map(t=>`<span>${esc(t)}</span>`).join('')}</div></dd></dl><h4>Overview</h4><p>${esc(p.sum)}</p>${p.img?`<figure class="fig2"><img src="${p.img[0]}" alt="${esc(p.img[1])}" loading="lazy"><figcaption>${esc(p.img[1])}</figcaption></figure>`:''}<h4>${p.status==='planned'?'Scope':'Results'}</h4><div class="res">${p.res.map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>${p.timeline?(()=>{const L={is:['Idle standing','#9aa5a1'],il:['Idle lying down','#6d5a8a'],ws:['Workout standing','var(--acc)'],wl:['Workout lying down','#ff6f59'],wt:['Transition','#c9b44a']};const row=str=>{const r=str.split(',').map(x=>[x.slice(0,2),+x.slice(2)]);const n=r.reduce((a,b)=>a+b[1],0);return `<div class=\"tlr\">${r.map(([k,c])=>`<i title=\"${L[k][0]}: ${c}s\" style=\"flex:${c};background:${L[k][1]}\"></i>`).join('')}</div>`};return `<h4>Unseen 5-minute workout: actual vs. predicted, second by second</h4><div class=\"tl2\"><span>Actual</span>${row(p.timeline.act)}<span>Predicted</span>${row(p.timeline.pred)}</div><div class=\"leg\">${Object.values(L).filter((_,i)=>i!==1).map(([a,c])=>`<span><i style=\"background:${c}\"></i>${a}</span>`).join('')}</div>`})():''}${p.heat?(()=>{const mx=Math.max(...p.heat.flat());const D=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];return `<h4>Average rides per hour, by day and hour</h4><div class=\"hm\">${p.heat.map((r,i)=>`<span>${D[i]}</span>${r.map((v,h)=>`<i title=\"${D[i]} ${h}:00 – ${v.toLocaleString()} rides\" style=\"opacity:${(0.08+0.92*v/mx).toFixed(2)}\"></i>`).join('')}`).join('')}<span></span>${Array.from({length:24},(_,h)=>`<b>${h%6===0?h:''}</b>`).join('')}</div><p class=\"note\">Recreated from the cleaned dataset. Darker means busier: commuter peaks at 8 AM and 5–6 PM on weekdays, a single afternoon hump on weekends.</p>`})():''}${p.video?`<h4>Video walkthrough</h4><video controls preload="metadata" playsinline src="${p.video}" style="width:100%;border-radius:8px;background:#000"></video>`:''}${p.bars?(()=>{const mx=Math.max(...p.bars.map(b=>b[1]));const mn=p.fmt==='pct1'?0.95:0;const f=v=>p.fmt==='pct'?Math.round(v*100)+'%':p.fmt==='pct1'?(v*100).toFixed(1)+'%':p.fmt==='int'?v.toLocaleString():p.fmt==='num3'?v.toFixed(3):p.fmt==='usd'?'$'+Math.round(v/1000)+'K':p.fmt==='num'?v.toFixed(1):v.toFixed(2);return `<h4>${esc(p.barsTitle||'Model fit (R²) as predictors were added')}</h4><div class="bars">${p.bars.map(([a,v])=>`<div><span>${esc(a)}</span><i style="width:${(v-mn)/(mx-mn)*100}%"></i><b>${f(v)}</b></div>`).join('')}</div>`})():''}<h4>${p.status==='planned'?'What I’m building':'What I did'}</h4><ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.code?`<h4>${p.status==='planned'?'Draft query':'Code'} <button class="cpy" id="cpy">Copy</button></h4><pre><code>${esc(p.code)}</code></pre>`:''}`;
+ const cb=$('#cpy');if(cb)cb.addEventListener('click',()=>{navigator.clipboard.writeText(p.code).then(()=>{cb.textContent='Copied'},()=>{cb.textContent='Copy failed'})});
+ document.body.classList.add('open');peek.setAttribute('aria-hidden','false');peek.scrollTop=0;$('#px').focus();
+ if(push&&location.hash!=='#'+id)history.replaceState(null,'','#'+id);}
+function close(clear){document.body.classList.remove('open');peek.setAttribute('aria-hidden','true');if(clear&&P.some(p=>'#'+p.id===location.hash))history.replaceState(null,'',' ');if(last)last.focus();}
+document.addEventListener('click',e=>{const b=e.target.closest('.card');if(b){last=b;open(b.dataset.id,true)}});
+$('#px').addEventListener('click',()=>close(true));$('#scrim').addEventListener('click',()=>close(true));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('open'))close(true)});
+const route=()=>{const h=location.hash.slice(1);if(P.some(p=>p.id===h))open(h,false);else if(document.body.classList.contains('open'))close(false)};
+addEventListener('hashchange',route);route();
+
+/* cover: a Gantt chart */
+const s=$('#cover');
+const bars=[[.04,.28,0],[.18,.22,1],[.30,.34,0],[.10,.20,2],[.46,.30,1],[.58,.26,0],[.40,.16,2],[.70,.24,1]];
+const drawCover=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const rows=bars.length,rh=H/(rows+1.2),bh=Math.max(8,rh*.42);const col=['#e6f5c8','#9fd6b8','#ff6f59'];let g='';
+ for(let x=0;x<W;x+=W/12)g+=`<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#ffffff" stroke-opacity=".07"/>`;
+ bars.forEach(([a,w,k],i)=>{const y=rh*(i+.8),x=a*W,bw=w*W;g+=`<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="${bh/2}" fill="${col[k]}" fill-opacity="${k===2?.9:.75}"/>`;
+  g+=`<rect x="${x}" y="${y}" width="${bw*.55}" height="${bh}" rx="${bh/2}" fill="#ffffff" fill-opacity=".18"/>`;
+  if(i%2===0){const mx=x+bw+bh*1.2,my=y+bh/2,r=bh*.6;g+=`<path d="M${mx} ${my-r}L${mx+r} ${my}L${mx} ${my+r}L${mx-r} ${my}Z" fill="#e6f5c8"/>`}
+  if(i<rows-1&&i%3===0){const nx=x+bw,ny=y+bh/2,ty=rh*(i+1.8)+bh/2;g+=`<path d="M${nx} ${ny}h8V${ty}h6" fill="none" stroke="#e6f5c8" stroke-opacity=".5" stroke-width="1.5"/>`}});
+ const tx=W*.78;g+=`<line x1="${tx}" y1="0" x2="${tx}" y2="${H}" stroke="#ff6f59" stroke-width="2" stroke-dasharray="4 5"/>`;
+ s.innerHTML=g};
+const coverRO=new ResizeObserver(drawCover);coverRO.observe(s);
+}
+</script>
+</body>
+</html>
