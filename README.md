@@ -1,6 +1,6 @@
 # Navya Sonti | Portfolio
 
-**Live site: [navyasonti.github.io](https://navyasonti.github.io)**
+**Live site: [navyasonti.github.io/portfolio](https://navyasonti.github.io/portfolio/)**
 
 Program manager and data analyst. My portfolio covers program management, SQL, analytics and BI, machine learning and EMBA strategy projects.
 
