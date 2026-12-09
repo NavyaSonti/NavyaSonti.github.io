@@ -37,7 +37,7 @@ h2{font-size:clamp(26px,3vw,32px);margin-bottom:8px}
 </style>
 <header class="top"><div class="wrap">
   <a class="brand" href="https://github.com/NavyaSonti" target="_blank" rel="noopener" title="My GitHub profile">Navya Sonti</a>
-  <nav class="nav" aria-label="Sections"><a class="opt" href="#featured">Featured</a><a href="#work" data-go="sql">SQL</a><a href="#work">Projects</a><a class="opt" href="#experience">Experience</a><a class="opt" href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <nav class="nav" aria-label="Sections"><a class="opt" href="#featured">Featured</a><a href="#work" data-go="sql">SQL</a><a class="opt" href="#charts">Charts</a><a href="#work">Projects</a><a class="opt" href="#experience">Experience</a><a class="opt" href="#education">Education</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <style>
@@ -107,6 +107,18 @@ h2{font-size:clamp(26px,3vw,32px);margin-bottom:8px}
   <h2>Featured work</h2>
   <p class="lead">A few projects I’m proud of, from running a program schedule to cleaning up messy data with SQL.</p>
   <div class="feat" id="feat"></div>
+</section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card.ctile{padding:0;overflow:hidden;display:flex;flex-direction:column;text-align:left;gap:0}
+.ctile img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;display:block;border-bottom:1px solid var(--line)}
+.ctile span{padding:12px 16px;font-weight:600;font-size:15px;color:var(--ink)}
+</style>
+<section class="block" id="charts">
+  <h2>Charts from my projects</h2>
+  <p class="lead">A few visuals from my analysis work. Click one to see the full project.</p>
+  <div class="cgrid"><button class="card ctile" data-id="stimulus-spending"><img src="charts/stimulus-spending-checks.png" alt="Consumer spending and the three stimulus checks" loading="lazy"><span>Consumer spending and the three stimulus checks</span></button><button class="card ctile" data-id="ipl-eda-clustering"><img src="charts/ipl-match-analysis-67-6.png" alt="IPL batter clusters: silhouette analysis" loading="lazy"><span>IPL batter clusters: silhouette analysis</span></button><button class="card ctile" data-id="drug-review-sentiment"><img src="charts/drug-review-sentiment-21-9.png" alt="215K drug reviews: what positive reviews say" loading="lazy"><span>215K drug reviews: what positive reviews say</span></button><button class="card ctile" data-id="admissions-prediction"><img src="charts/admissions-nn-loss.png" alt="Neural network built from scratch in NumPy" loading="lazy"><span>Neural network built from scratch in NumPy</span></button><button class="card ctile" data-id="ipl-eda-clustering"><img src="charts/ipl-match-analysis-54-1.png" alt="Hierarchical clustering of IPL batters" loading="lazy"><span>Hierarchical clustering of IPL batters</span></button><button class="card ctile" data-id="drug-review-sentiment"><img src="charts/drug-review-sentiment-12-5.png" alt="Most-reviewed conditions" loading="lazy"><span>Most-reviewed conditions</span></button></div>
 </section>
 
 <style>
@@ -501,7 +513,7 @@ const P=[
   res:[['0.88','information gain for test score (vs 0.36 for GPA)'],['34 / 34','applicants with test score ≥ 955 were admitted'],['98%','training accuracy of my NumPy neural network (62 of 63)']],
   pts:['Calculated entropy and information gain by hand, confirming test score as the decision tree’s root split, then built the tree in R with rpart.','Ran Multinomial Naive Bayes in Python (45% accuracy across 3 classes) and read the class probabilities for each applicant.','Used exploratory analysis to find a clear rule the models missed: every applicant scoring 955 or above was admitted.','Wrote a neural network from scratch in NumPy (3 inputs, 4 hidden units, sigmoid activations, backpropagation) and compared results at 100, 300 and 500 epochs.'],
   code:'self.z  = X @ self.W1 + self.b       # input → hidden\nself.h  = self.Sigmoid(self.z)\nself.z2 = self.h @ self.W2 + self.c  # hidden → output\noutput  = self.Sigmoid(self.z2)\n\n# backpropagation\nself.W1 -= LR * X.T @ (error @ self.W2.T * self.Sigmoid(self.h, deriv=True))',
-  charts:[["charts/student-admissions-9-0.png", "Confusion matrix: admit, decline and wait predictions"]],
+  charts:[["charts/admissions-nn-loss.png", "Training loss of my NumPy neural network over 500 epochs"], ["charts/admissions-nn-confusion.png", "Neural network confusion matrix: 62 of 63 correct"], ["charts/student-admissions-9-0.png", "Naive Bayes confusion matrix for admit, decline and wait (45% accuracy)"]],
   tools:['Python','NumPy','R','rpart','Naive Bayes','Neural networks']},
  {id:'titanic-association-rules',c:'academic',e:'🚢',t:'Titanic Survival Patterns – Association Rules',org:'University of Colorado Boulder · Machine Learning',when:'Fall 2022',role:'Graduate assignment',kpi:'Women 1.9× more likely to survive',
   sum:'Cleaned the Titanic passenger list, including invalid entries such as text in the age and survival fields, and mined association rules between sex, port of embarkation and survival.',
@@ -532,6 +544,7 @@ const P=[
   pts:['Joined daily card-spending, Google mobility, CDC COVID and employment data with weekly job-posting and unemployment-claims data by state and date.','Cleaned the merged data (NA handling, type fixes, removing zero-spend rows) and rolled daily figures up to weekly state averages.','Encoded each stimulus check as a before/after feature and fit a linear model controlling for mobility and employment. All five predictors were statistically significant.','Documented our own biases and the data’s (Android-skewed mobility data, check effects that never fade in our encoding) and recommended time-series models as a next step.'],
   code:'mod <- lm(spend_all ~ gps_retail_and_recreation + emp +\n            first_check + second_check + third_check,\n          data = df_weekly)\nsummary(mod)   # Adjusted R-squared: 0.6321',
   codeT:"Regression model",codes:[["Joining seven public datasets", "df <- left_join(affinity_daily_df, move_daily_df, by = c(\"year\", \"month\", \"day\", \"statefips\"))\ndf <- left_join(df, covid_daily_df, by = c(\"year\", \"month\", \"day\", \"statefips\"))\ndf <- left_join(df, employment_daily_df, by = c(\"year\", \"month\", \"day\", \"statefips\"))\ndf <- full_join(df, job_listings_weekly_df,\n                by = c(\"year\", \"month\", \"day\" = \"day_endofweek\", \"statefips\"))\ndf <- full_join(df, ui_claims_weekly_df,\n                by = c(\"year\", \"month\", \"day\" = \"day_endofweek\", \"statefips\"))\ndf <- left_join(df, state_id, by = c(\"statefips\"))"], ["Building a date and weekly index", "df <- df %>% unite(\"date\", day:month:year, remove = FALSE, sep = \"-\")\ndf$date <- dmy(df$date)\ndf <- df %>% mutate(week = epiweek(date))"]],
+  charts:[["charts/stimulus-spending-checks.png", "Spending vs. the pre-pandemic baseline, with the three stimulus checks marked"], ["charts/stimulus-spending-employment.png", "Spending vs. employment level across states and weeks, with a linear fit"], ["charts/stimulus-employment-income.png", "Employment vs. the pre-pandemic level for two income groups"]],
   tools:['R','tidyverse','lubridate','ggplot2','Linear regression','R Markdown','Teamwork']},
  {id:'covid-r-analysis',c:'academic',e:'🦠',t:'COVID-19 Trends in R – Johns Hopkins Data',org:'University of Colorado Boulder · Data Science as a Field',when:'2021',role:'Coursework',kpi:'Tidyverse pipeline + linear model',
   sum:'Pulled the Johns Hopkins COVID-19 time series straight from GitHub, reshaped it into tidy data and compared states by cases and deaths per thousand residents.',
