@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seattle Neighborhood Finder | Navya Sonti</title>
+<meta name="description" content="Set your budget, commute, safety and lifestyle priorities and see which Seattle neighborhoods fit, with the numbers behind each match.">
+<meta property="og:title" content="Seattle Neighborhood Finder">
+<meta property="og:description" content="See which Seattle neighborhoods fit your budget, commute, safety and lifestyle priorities.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121615);--ink:light-dark(#18201e,#e8ecea);--mute:light-dark(#5e6966,#9aa6a2);--line:light-dark(#dfe5e3,#2a3531);--soft:light-dark(#f5f8f7,#1a201e);--card:light-dark(#fff,#171c1b);--green:#00463c;--acc:light-dark(#00695a,#7fd8bf);--tag:light-dark(#eaf3f0,#1f2e2a);--warn:light-dark(#a33d28,#ff9d8a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+a{color:var(--acc)}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+.top{border-bottom:1px solid var(--line)}.top .wrap{display:flex;align-items:center;min-height:56px;justify-content:space-between;gap:12px}
+.top a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+.intro{padding:36px 0 24px}.intro h1{font-size:clamp(32px,5vw,46px)}.intro p{color:var(--mute);max-width:60ch;margin:12px 0 0;font-size:17px}
+.app{display:grid;grid-template-columns:340px minmax(0,1fr);gap:36px;align-items:start;padding-bottom:48px}
+form{display:grid;gap:22px;background:var(--soft);border-radius:16px;padding:22px}
+fieldset{border:0;margin:0;padding:0}legend,.lab{font-weight:600;padding:0;margin-bottom:8px;display:flex;justify-content:space-between;width:100%;gap:8px}
+.lab output{font-variant-numeric:tabular-nums;color:var(--acc)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px;margin:0}
+select{width:100%;min-height:44px;font:inherit;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 10px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.seg label,.chips label{cursor:pointer;position:relative}.seg input,.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:14px;font-weight:500;text-align:center}
+.seg label+label span{border-left:1px solid var(--line)}
+.seg input:checked+span{background:var(--green);color:#fff}.seg input:focus-visible+span,.chips input:focus-visible+span{outline:2px solid var(--acc);outline-offset:-3px}
+.pri{display:grid;gap:14px}.pri .row>b{display:block;font-size:14px;font-weight:500;margin-bottom:5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{display:flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500;background:var(--bg)}
+.chips input:checked+span{background:var(--green);border-color:var(--green);color:#fff}
+.hint{color:var(--mute);font-size:13.5px;margin:6px 0 0}
+.rh{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:14px}.rh h2{font-size:24px}
+button{font:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}button:hover{border-color:var(--acc)}
+.res{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.res li{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card)}
+.res li.first{border:2px solid var(--acc)}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.hd h3{font-size:21px}.hd .sc{font:700 24px "Inter Tight",sans-serif;color:var(--acc);white-space:nowrap;font-variant-numeric:tabular-nums}.hd .sc small{font:500 13px Inter,sans-serif;color:var(--mute)}
+.why{margin:6px 0 14px}.why .no{color:var(--warn)}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0}.st dt{font-size:13px;color:var(--mute)}.st dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.bar{height:5px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.cmp{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;min-height:44px;cursor:pointer;width:max-content}.cmp input{width:20px;height:20px;accent-color:var(--acc)}
+#more{width:100%;margin-top:14px}
+#compare{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px;overflow-x:auto}#compare h3{margin-bottom:10px;font-size:18px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 10px 8px 0;border-top:1px solid var(--line);vertical-align:top}thead th{border-top:0}tbody th{font-weight:500;color:var(--mute)}td.best{font-weight:700;color:var(--acc)}
+.notes{border-top:1px solid var(--line);padding:40px 0 56px}.notes .two{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}.notes h2{font-size:26px;margin-bottom:18px}.notes h3{font-size:18px;margin-bottom:6px}.notes p,.notes ul{margin:0;max-width:62ch}.notes ul{padding-left:18px}.notes li{margin-bottom:4px}
+@media(max-width:860px){.app{grid-template-columns:minmax(0,1fr);gap:28px}.notes .two{grid-template-columns:1fr}.intro{padding:26px 0 18px}}
+@media(max-width:520px){.st{grid-template-columns:1fr 1fr}form{padding:18px 16px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="../">← Navya Sonti</a><a href="#how">How it works</a></div></header>
+<main class="wrap">
+<div class="intro"><h1>Seattle Neighborhood Finder</h1><p>Moving to Seattle and not sure where to look? Tell it what you can pay, where you work and what matters to you. It ranks 38 neighborhoods and shows the numbers behind each one.</p></div>
+<div class="app">
+<form id="f" aria-label="Your priorities">
+  <div><label class="lab" for="budget">Monthly rent budget <output id="bo" for="budget"></output></label><input type="range" id="budget" min="1300" max="3200" step="50" value="2200"></div>
+  <div><label class="lab" for="work">Where you work</label><select id="work"></select></div>
+  <fieldset id="modeBox"><legend>How you get there</legend><div class="seg" style="grid-template-columns:1fr 1fr"><label><input type="radio" name="mode" value="t" checked><span>Bus or train</span></label><label><input type="radio" name="mode" value="c"><span>Car or bike</span></label></div></fieldset>
+  <fieldset><legend>Lifestyle you want</legend><div class="chips"><label><input type="checkbox" name="life" value="w" checked><span>Walk to shops</span></label><label><input type="checkbox" name="life" value="b"><span>Easy biking</span></label><label><input type="checkbox" name="life" value="t"><span>Live without a car</span></label></div></fieldset>
+  <fieldset><legend>How much each one matters</legend><div class="pri" id="pri"></div></fieldset>
+</form>
+<section aria-labelledby="rt">
+  <div class="rh"><h2 id="rt">Your best matches</h2><button type="button" id="share">Copy link to these results</button></div>
+  <p id="msg" class="hint" role="status" aria-live="polite" style="margin:0 0 12px"></p>
+  <div id="compare" hidden></div>
+  <ol class="res" id="res"></ol>
+  <button type="button" id="more"></button>
+</section>
+</div>
+<section class="notes" id="how"><h2>How it works</h2><div class="two">
+<div><h3>The problem</h3><p>Rent, commute, crime and walkability all live on different websites. Someone new to Seattle has to open each one and compare in their head. This puts them side by side and lets the person decide what counts most.</p></div>
+<div><h3>The match score</h3><p>Each neighborhood gets 0 to 100 points for budget, commute, safety and lifestyle. The match is their average, weighted by how much you said each one matters. "Very" counts three times as much as "Some", and "Skip" leaves it out.</p></div>
+<div><h3>Where the numbers come from</h3><ul>
+<li><a href="https://www.rentcafe.com/average-rent-market-trends/us/wa/seattle/">RentCafe</a>: average rent across all apartment sizes, in buildings with 50 or more units, updated November 29, 2026.</li>
+<li><a href="https://cos-data.seattle.gov/d/tazs-3rd5">Seattle Police Department</a>: violent and property offenses from December 2025 to November 2026.</li>
+<li><a href="https://data-seattlecitygis.opendata.arcgis.com/">City of Seattle</a>: population from the 2020-2024 American Community Survey.</li>
+<li><a href="https://www.walkscore.com/WA/Seattle">Walk Score</a>: walk, transit and bike scores. Ballard uses the score for one central address.</li></ul>
+<p style="margin-top:8px"><a href="data.csv" download>Download the data (CSV)</a></p></div>
+<div><h3>What to keep in mind</h3><ul>
+<li>Small buildings and house rentals can cost more or less than these averages.</li>
+<li>Commute is a straight-line distance, so check the real trip before you sign a lease.</li>
+<li>Police and census areas are larger than some neighborhoods, so neighbors can share a crime rate. Rates look high where many people visit but few live, like Pioneer Square.</li>
+<li>It does not use race, income or any other data about who lives in a neighborhood.</li></ul></div>
+<div><h3>What's next</h3><ul><li>Real door-to-door travel times</li><li>Rent by number of bedrooms</li><li>Feedback from people who are moving to Seattle</li></ul></div>
+</div></section>
+</main>
+<script>
+const D=[{"n":"Capitol Hill","r":2143,"w":93,"t":76,"b":84,"y":47.623,"x":-122.318,"g":"Capitol Hill","c":90.6},{"n":"Belltown","r":2876,"w":98,"t":97,"b":76,"y":47.614,"x":-122.347,"g":"Belltown","c":110.5},{"n":"South Lake Union","r":2773,"w":94,"t":85,"b":80,"y":47.623,"x":-122.337,"g":"South Lake Union and Eastlake","c":87.5},{"n":"Eastlake","r":2283,"w":82,"t":56,"b":77,"y":47.638,"x":-122.326,"g":"South Lake Union and Eastlake","c":87.5},{"n":"First Hill","r":2267,"w":98,"t":98,"b":79,"y":47.609,"x":-122.324,"g":"First Hill","c":78.8},{"n":"International District","r":1862,"w":98,"t":100,"b":83,"y":47.598,"x":-122.323,"g":"Pioneer Square and International District","c":239.8},{"n":"Pioneer Square","r":2554,"w":97,"t":100,"b":78,"y":47.601,"x":-122.333,"g":"Pioneer Square and International District","c":239.8},{"n":"Lower Queen Anne","r":2280,"w":92,"t":69,"b":76,"y":47.624,"x":-122.357,"g":"Queen Anne","c":60.5},{"n":"East Queen Anne","r":2505,"w":82,"t":68,"b":71,"y":47.637,"x":-122.35,"g":"Queen Anne","c":60.5},{"n":"West Queen Anne","r":2256,"w":84,"t":59,"b":65,"y":47.638,"x":-122.364,"g":"Queen Anne","c":60.5},{"n":"North Queen Anne","r":2120,"w":74,"t":61,"b":65,"y":47.647,"x":-122.363,"g":"Queen Anne","c":60.5},{"n":"Fremont","r":2329,"w":90,"t":61,"b":80,"y":47.655,"x":-122.35,"g":"Fremont","c":48.6},{"n":"Wallingford","r":2451,"w":85,"t":64,"b":86,"y":47.661,"x":-122.333,"g":"Wallingford","c":37.3},{"n":"University District","r":2295,"w":93,"t":82,"b":87,"y":47.661,"x":-122.313,"g":"University District","c":77.1},{"n":"Green Lake","r":2560,"w":84,"t":60,"b":88,"y":47.68,"x":-122.326,"g":"Green Lake, Roosevelt and Ravenna","c":36.8},{"n":"Roosevelt","r":2114,"w":84,"t":61,"b":89,"y":47.676,"x":-122.317,"g":"Green Lake, Roosevelt and Ravenna","c":36.8},{"n":"Ravenna","r":2796,"w":80,"t":62,"b":81,"y":47.675,"x":-122.301,"g":"Green Lake, Roosevelt and Ravenna","c":36.8},{"n":"Ballard","r":2232,"w":98,"t":53,"b":97,"y":47.669,"x":-122.378,"g":"Greater Ballard","c":44.4},{"n":"Whittier Heights","r":1959,"w":82,"t":50,"b":79,"y":47.683,"x":-122.372,"g":"Greater Ballard","c":44.4},{"n":"Loyal Heights","r":1558,"w":73,"t":48,"b":81,"y":47.688,"x":-122.387,"g":"Greater Ballard","c":44.4},{"n":"Crown Hill","r":2592,"w":76,"t":52,"b":67,"y":47.697,"x":-122.372,"g":"Greater Ballard","c":44.4},{"n":"Greenwood","r":2090,"w":85,"t":54,"b":81,"y":47.693,"x":-122.355,"g":"Greenwood and Phinney Ridge","c":38.6},{"n":"Maple Leaf","r":2324,"w":71,"t":63,"b":74,"y":47.696,"x":-122.317,"g":"Northgate area","c":42.2},{"n":"North College Park","r":1884,"w":74,"t":65,"b":75,"y":47.7,"x":-122.34,"g":"Northgate area","c":42.2},{"n":"Haller Lake","r":2136,"w":56,"t":52,"b":61,"y":47.722,"x":-122.333,"g":"Northgate area","c":42.2},{"n":"Pinehurst","r":1924,"w":73,"t":55,"b":71,"y":47.718,"x":-122.317,"g":"Northgate area","c":42.2},{"n":"Bitter Lake","r":1782,"w":70,"t":52,"b":74,"y":47.722,"x":-122.349,"g":"Bitter Lake and Broadview","c":39.4},{"n":"Broadview","r":1738,"w":46,"t":45,"b":44,"y":47.722,"x":-122.361,"g":"Bitter Lake and Broadview","c":39.4},{"n":"Victory Heights","r":1691,"w":72,"t":55,"b":58,"y":47.711,"x":-122.305,"g":"Lake City area","c":25.7},{"n":"Olympic Hills","r":1758,"w":66,"t":53,"b":71,"y":47.726,"x":-122.3,"g":"Lake City area","c":25.7},{"n":"North Admiral","r":2267,"w":71,"t":42,"b":66,"y":47.579,"x":-122.386,"g":"Admiral and Alki","c":44.5},{"n":"Fairmount Park","r":2122,"w":80,"t":50,"b":63,"y":47.554,"x":-122.38,"g":"West Seattle Junction to Fauntleroy","c":27.7},{"n":"High Point","r":1971,"w":53,"t":48,"b":56,"y":47.543,"x":-122.37,"g":"High Point","c":28.1},{"n":"Roxhill","r":1967,"w":66,"t":52,"b":58,"y":47.527,"x":-122.372,"g":"Roxhill, Westwood and Arbor Heights","c":41.0},{"n":"North Delridge","r":2287,"w":61,"t":53,"b":66,"y":47.562,"x":-122.363,"g":"North Delridge","c":42.2},{"n":"North Beacon Hill","r":1942,"w":78,"t":74,"b":79,"y":47.578,"x":-122.311,"g":"North Beacon Hill","c":46.3},{"n":"Mount Baker","r":1311,"w":76,"t":62,"b":72,"y":47.578,"x":-122.292,"g":"Mount Baker and Columbia City","c":50.4},{"n":"Columbia City","r":2361,"w":85,"t":62,"b":67,"y":47.56,"x":-122.287,"g":"Mount Baker and Columbia City","c":50.4}];
+const W={dt:['Downtown Seattle',47.608,-122.335],slu:['South Lake Union',47.622,-122.337],fre:['Fremont',47.649,-122.351],uw:['University of Washington',47.655,-122.308],kir:['Kirkland',47.670,-122.197],bel:['Downtown Bellevue',47.615,-122.195],red:['Redmond (Microsoft area)',47.642,-122.137],bf:['Boeing Field',47.530,-122.302],sea:['Sea-Tac Airport',47.444,-122.302],home:['I work from home',0,0]};
+const PR=[['budget','Budget',3],['commute','Commute',1],['safety','Safety',1],['life','Lifestyle',1]];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$('#work').innerHTML=Object.entries(W).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('');
+$('#pri').innerHTML=PR.map(([k,t,d])=>`<div class="row" role="radiogroup" aria-label="${t}"><b>${t}</b><div class="seg">${[[0,'Skip'],[1,'Some'],[3,'Very']].map(([v,l])=>`<label><input type="radio" name="p_${k}" value="${v}" ${v===d?'checked':''}><span>${l}</span></label>`).join('')}</div></div>`).join('');
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const miles=(a,b,c,d)=>{const r=Math.PI/180,h=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 7917.5*Math.asin(Math.sqrt(h))};
+const clamp=x=>Math.max(0,Math.min(100,x));
+const crimes=[...D].map(d=>d.c).sort((a,b)=>a-b),med=crimes[Math.floor(crimes.length/2)];
+const safe=c=>{const lo=crimes.filter(x=>x<c).length,eq=crimes.filter(x=>x===c).length;return 100*(1-(lo+(eq-1)/2)/(crimes.length-1))};
+let all=false,pick=new Set();
+function read(){const v=n=>$(`input[name="${n}"]:checked`).value;return{b:+$('#budget').value,w:$('#work').value,m:v('mode'),l:$$('input[name=life]:checked').map(i=>i.value),p:Object.fromEntries(PR.map(([k])=>[k,+v('p_'+k)]))}}
+function score(d,s){
+  const o={d};const over=(d.r-s.b)/s.b;
+  o.budget=over<=0?80+20*Math.min(1,-over/.3):clamp(80-over/.35*80);
+  const w=W[s.w];o.mi=s.w==='home'?null:miles(d.y,d.x,w[1],w[2]);
+  if(o.mi!==null){const near=clamp(100-o.mi/12*100);o.commute=s.m==='t'?near*.6+d.t*.4:near}
+  o.safety=safe(d.c);
+  o.life=s.l.length?s.l.reduce((a,k)=>a+d[k],0)/s.l.length:null;
+  let sum=0,wt=0;for(const[k]of PR){if(o[k]===undefined||o[k]===null)continue;sum+=o[k]*s.p[k];wt+=s.p[k]}
+  o.total=wt?sum/wt:null;return o}
+function why(o,s){const g=[],n=[],d=o.d;
+  const diff=s.b-d.r;if(s.p.budget){if(diff>=50)g.push(`${usd(diff)} under your budget`);else if(diff>=0)g.push('right at your budget');else n.push(`${usd(-diff)} over your budget`)}
+  if(s.p.commute&&o.mi!==null){if(o.mi<3)g.push(`${o.mi.toFixed(1)} miles from work`);else if(o.mi>8)n.push(`${o.mi.toFixed(1)} miles from work`);if(s.m==='t'&&d.t<50)n.push('fewer transit options')}
+  if(s.p.safety){if(o.safety>=66)g.push('lower crime rate than most of the list');else if(o.safety<=33)n.push('higher crime rate than most of the list')}
+  if(s.p.life){if(s.l.includes('w')){if(d.w>=90)g.push('daily errands on foot');else if(d.w<60)n.push('you would need a car for many errands')}if(s.l.includes('b')&&d.b>=80)g.push('great for biking')}
+  const cap=t=>t?t[0].toUpperCase()+t.slice(1)+'.':'';
+  return `${cap(g.join(', '))}${n.length?` <span class="no">${cap(n.join(', '))}</span>`:''}`||'A middle-of-the-road match on what you picked.'}
+const cell=(t,v,p)=>`<div><dt>${t}</dt><dd>${v}</dd>${p==null?'':`<div class="bar"><i style="width:${Math.round(p)}%"></i></div>`}</div>`;
+function draw(){const s=read();$('#bo').textContent=usd(s.b);$('#modeBox').hidden=s.w==='home';
+  const R=D.map(d=>score(d,s));const none=R[0].total===null;
+  $('#msg').textContent='';
+  if(none){$('#res').innerHTML='';$('#more').hidden=true;$('#compare').hidden=true;$('#msg').textContent='Mark at least one thing as "Some" or "Very" to see matches.';return}
+  R.sort((a,b)=>b.total-a.total||a.d.r-b.d.r);
+  const fit=R.filter(o=>o.d.r<=s.b).length;$('#msg').textContent=`${fit} of ${D.length} neighborhoods ${fit===1?'has':'have'} an average rent within ${usd(s.b)}.`;
+  $('#res').innerHTML=R.slice(0,all?99:5).map((o,i)=>`<li class="${i?'':'first'}"><div class="hd"><h3>${i+1}. ${o.d.n}</h3><span class="sc">${Math.round(o.total)}<small> / 100</small></span></div><p class="why">${why(o,s)}</p><dl class="st">${cell('Average rent',usd(o.d.r),o.budget)}${cell('Distance to work',o.mi===null?'Home':o.mi.toFixed(1)+' mi',o.mi===null?null:o.commute)}${cell('Crimes per 1,000 people',Math.round(o.d.c),o.safety)}${cell('Walk / transit / bike',`${o.d.w} / ${o.d.t} / ${o.d.b}`,o.life)}</dl><label class="cmp"><input type="checkbox" data-n="${o.d.n}" ${pick.has(o.d.n)?'checked':''} ${!pick.has(o.d.n)&&pick.size>2?'disabled':''}>Compare</label></li>`).join('');
+  $('#more').hidden=false;$('#more').textContent=all?'Show top 5 only':`Show all ${D.length} neighborhoods`;
+  const C=R.filter(o=>pick.has(o.d.n));$('#compare').hidden=C.length<2;
+  if(C.length>1){const row=(t,f,v,lo)=>{const x=C.map(v),b=(lo?Math.min:Math.max)(...x);return `<tr><th scope="row">${t}</th>${C.map((o,i)=>`<td class="${x[i]===b?'best':''}">${f(o)}</td>`).join('')}</tr>`};
+    $('#compare').innerHTML=`<h3>Side by side</h3><table><thead><tr><td></td>${C.map(o=>`<th scope="col">${o.d.n}</th>`).join('')}</tr></thead><tbody>${row('Match',o=>Math.round(o.total),o=>Math.round(o.total))}${row('Average rent',o=>usd(o.d.r),o=>o.d.r,1)}${C[0].mi===null?'':row('Miles to work',o=>o.mi.toFixed(1),o=>+o.mi.toFixed(1),1)}${row('Reported crimes per 1,000',o=>Math.round(o.d.c),o=>Math.round(o.d.c),1)}${row('Walk Score',o=>o.d.w,o=>o.d.w)}${row('Transit Score',o=>o.d.t,o=>o.d.t)}${row('Bike Score',o=>o.d.b,o=>o.d.b)}</tbody></table>`}
+}
+const link=()=>{const s=read();return `${location.origin==='null'?'':location.origin}${location.pathname}?b=${s.b}&w=${s.w}&m=${s.m}&l=${s.l.join('')}&p=${PR.map(([k])=>s.p[k]).join('')}`};
+function load(){const q=new URLSearchParams(location.search);if(!q.has('b'))return;const b=+q.get('b');if(b>=1300&&b<=3200)$('#budget').value=b;if(W[q.get('w')])$('#work').value=q.get('w');const set=(n,v)=>{const e=$$(`input[name="${n}"]`).find(i=>i.value===v);if(e)e.checked=true};set('mode',q.get('m'));const l=q.get('l')||'';$$('input[name=life]').forEach(i=>i.checked=l.includes(i.value));const p=q.get('p')||'';PR.forEach(([k],i)=>p[i]&&set('p_'+k,p[i]))}
+$('#f').addEventListener('input',draw);$('#f').addEventListener('submit',e=>e.preventDefault());
+$('#more').onclick=()=>{all=!all;draw()};
+$('#res').addEventListener('change',e=>{const n=e.target.dataset.n;if(!n)return;e.target.checked?pick.add(n):pick.delete(n);draw();const x=$(`#res [data-n="${n}"]`);if(x)x.focus()});
+$('#share').onclick=async()=>{const b=$('#share');try{await navigator.clipboard.writeText(link());b.textContent='Link copied'}catch(e){history.replaceState(null,'',link());b.textContent='Link is in the address bar'}setTimeout(()=>b.textContent='Copy link to these results',2500)};
+load();draw();
+</script>
+</body>
+</html>

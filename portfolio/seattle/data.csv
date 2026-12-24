@@ -1,0 +1,39 @@
+neighborhood,avg_rent_usd,walk_score,transit_score,bike_score,approx_lat,approx_lon,crime_area,violent_offenses,property_offenses,area_population,offenses_per_1000
+Capitol Hill,2143,93,76,84,47.623,-122.318,Capitol Hill,472,2517,32974,90.6
+Belltown,2876,98,97,76,47.614,-122.347,Belltown,196,1075,11500,110.5
+South Lake Union,2773,94,85,80,47.623,-122.337,South Lake Union and Eastlake,299,2298,29688,87.5
+Eastlake,2283,82,56,77,47.638,-122.326,South Lake Union and Eastlake,299,2298,29688,87.5
+First Hill,2267,98,98,79,47.609,-122.324,First Hill,249,1348,20267,78.8
+International District,1862,98,100,83,47.598,-122.323,Pioneer Square and International District,410,1199,6710,239.8
+Pioneer Square,2554,97,100,78,47.601,-122.333,Pioneer Square and International District,410,1199,6710,239.8
+Lower Queen Anne,2280,92,69,76,47.624,-122.357,Queen Anne,178,2624,46310,60.5
+East Queen Anne,2505,82,68,71,47.637,-122.35,Queen Anne,178,2624,46310,60.5
+West Queen Anne,2256,84,59,65,47.638,-122.364,Queen Anne,178,2624,46310,60.5
+North Queen Anne,2120,74,61,65,47.647,-122.363,Queen Anne,178,2624,46310,60.5
+Fremont,2329,90,61,80,47.655,-122.35,Fremont,41,869,18742,48.6
+Wallingford,2451,85,64,86,47.661,-122.333,Wallingford,39,659,18713,37.3
+University District,2295,93,82,87,47.661,-122.313,University District,209,1639,23956,77.1
+Green Lake,2560,84,60,88,47.68,-122.326,"Green Lake, Roosevelt and Ravenna",84,1593,45512,36.8
+Roosevelt,2114,84,61,89,47.676,-122.317,"Green Lake, Roosevelt and Ravenna",84,1593,45512,36.8
+Ravenna,2796,80,62,81,47.675,-122.301,"Green Lake, Roosevelt and Ravenna",84,1593,45512,36.8
+Ballard,2232,98,53,97,47.669,-122.378,Greater Ballard,213,2231,55055,44.4
+Whittier Heights,1959,82,50,79,47.683,-122.372,Greater Ballard,213,2231,55055,44.4
+Loyal Heights,1558,73,48,81,47.688,-122.387,Greater Ballard,213,2231,55055,44.4
+Crown Hill,2592,76,52,67,47.697,-122.372,Greater Ballard,213,2231,55055,44.4
+Greenwood,2090,85,54,81,47.693,-122.355,Greenwood and Phinney Ridge,114,952,27609,38.6
+Maple Leaf,2324,71,63,74,47.696,-122.317,Northgate area,236,1413,39111,42.2
+North College Park,1884,74,65,75,47.7,-122.34,Northgate area,236,1413,39111,42.2
+Haller Lake,2136,56,52,61,47.722,-122.333,Northgate area,236,1413,39111,42.2
+Pinehurst,1924,73,55,71,47.718,-122.317,Northgate area,236,1413,39111,42.2
+Bitter Lake,1782,70,52,74,47.722,-122.349,Bitter Lake and Broadview,135,483,15699,39.4
+Broadview,1738,46,45,44,47.722,-122.361,Bitter Lake and Broadview,135,483,15699,39.4
+Victory Heights,1691,72,55,58,47.711,-122.305,Lake City area,134,667,31202,25.7
+Olympic Hills,1758,66,53,71,47.726,-122.3,Lake City area,134,667,31202,25.7
+North Admiral,2267,71,42,66,47.579,-122.386,Admiral and Alki,58,496,12455,44.5
+Fairmount Park,2122,80,50,63,47.554,-122.38,West Seattle Junction to Fauntleroy,109,984,39454,27.7
+High Point,1971,53,48,56,47.543,-122.37,High Point,49,213,9337,28.1
+Roxhill,1967,66,52,58,47.527,-122.372,"Roxhill, Westwood and Arbor Heights",54,771,20115,41.0
+North Delridge,2287,61,53,66,47.562,-122.363,North Delridge,32,239,6421,42.2
+North Beacon Hill,1942,78,74,79,47.578,-122.311,North Beacon Hill,131,608,15960,46.3
+Mount Baker,1311,76,62,72,47.578,-122.292,Mount Baker and Columbia City,223,1249,29178,50.4
+Columbia City,2361,85,62,67,47.56,-122.287,Mount Baker and Columbia City,223,1249,29178,50.4
