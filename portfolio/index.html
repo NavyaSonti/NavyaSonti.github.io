@@ -116,6 +116,7 @@ h2{font-size:clamp(26px,3vw,32px);margin-bottom:8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .tags span{background:var(--tag);color:var(--ink);font-size:13px;padding:2px 9px;border-radius:6px}
 </style>
+<style>.hl{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:20px 32px;flex-wrap:wrap;padding:26px;border:2px solid var(--acc);border-radius:16px;background:var(--soft)}.hl>div:first-child{flex:1 1 380px}.hl h3{font-size:24px;margin:4px 0 8px}.hl p{margin:0;max-width:60ch}.hlk{color:var(--acc);font-weight:600;font-size:14px}</style>
 <section class="block" id="featured">
   <h2>Featured work</h2>
   <p class="lead">A few projects I’m proud of, from running a program schedule to cleaning up messy data with SQL.</p>
@@ -602,10 +603,10 @@ const GROUPS=[
  {id:'ml',t:'Machine Learning & AI',cats:['machine-learning','computer-vision','nlp-ai','ipl-analytics'],lead:'Predictive models, computer vision, language models and a semester-long cricket analytics project.'},
  {id:'side',t:'Side Projects',cats:['side-projects'],lead:'Things I am building and learning on my own time.'},
  {id:'course',t:'Coursework & Practice',cats:['academic','web-dev'],lead:'Graduate coursework and practice projects in R, Python, Excel and web development.'}];
-const FEAT=['boeing-ims','meridian-heights','sap-migration','supply-chain-bi','workout-activity-recognition','ipl-score-prediction'];
+const FEAT=['seattle-neighborhood-finder','boeing-ims','meridian-heights','sap-migration','supply-chain-bi','workout-activity-recognition','ipl-score-prediction'];
 const catT=id=>CATS.find(c=>c.id===id).t;
 const card=(p,lab=true)=>`<button class="card" data-id="${p.id}"><div class="cl">${lab?esc(catT(p.c)):''}${p.status?'<em class="pill" style="font-style:normal">In progress</em>':''}</div><h3>${esc(p.t)}</h3><div class="org">${esc(p.org)}${p.when?' · '+esc(p.when):''}</div><div class="kpi">${esc(p.kpi)}</div><div class="tags">${p.tools.slice(0,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div></button>`;
-$('#feat').innerHTML=FEAT.map(id=>P.find(p=>p.id===id)).filter(Boolean).map(card).join('');
+$('#feat').innerHTML=FEAT.map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>p.app?`<div class="hl"><div><span class="hlk">Try it live</span><h3>${esc(p.t)}</h3><p>${esc(p.sum)}</p></div><div class="links"><a class="btn pri" href="${p.app}">Open the app</a><a class="btn" href="#${p.id}">How I approached it</a></div></div>`:card(p)).join('');
 const inG=g=>P.filter(p=>g.cats.includes(p.c)).sort((a,b)=>g.cats.indexOf(a.c)-g.cats.indexOf(b.c));
 let F='all';try{F=localStorage.getItem('pf')||'all'}catch(e){}
 if(F!=='all'&&!GROUPS.some(g=>g.id===F))F='all';
